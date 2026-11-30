@@ -1,0 +1,300 @@
+{
+ "created_at": "2026-11-30T12:12+09:00",
+ "us_market": [
+  {
+   "label": "NYダウ",
+   "symbol": "^DJI",
+   "unit": "ドル",
+   "digits": 0,
+   "value": 50774.94140625,
+   "change": 591.9921875,
+   "change_pct": 1.1796679882632555,
+   "date": "2026-11-27"
+  },
+  {
+   "label": "S&P500",
+   "symbol": "^GSPC",
+   "unit": "",
+   "digits": 0,
+   "value": 7297.490234375,
+   "change": 114.71044921875,
+   "change_pct": 1.5970202713969872,
+   "date": "2026-11-27"
+  },
+  {
+   "label": "ナスダック",
+   "symbol": "^IXIC",
+   "unit": "",
+   "digits": 0,
+   "value": 24129.5,
+   "change": 543.69921875,
+   "change_pct": 2.305197198062592,
+   "date": "2026-11-27"
+  },
+  {
+   "label": "半導体株指数（SOX）",
+   "symbol": "^SOX",
+   "unit": "",
+   "digits": 0,
+   "value": 9186.7099609375,
+   "change": 411.849609375,
+   "change_pct": 4.6935175361698445,
+   "date": "2026-11-27"
+  }
+ ],
+ "others": [
+  {
+   "label": "ドル円",
+   "symbol": "USDJPY=X",
+   "unit": "円",
+   "digits": 2,
+   "value": 159.281005859375,
+   "change": 0.066009521484375,
+   "change_pct": 0.041459361870832545,
+   "date": "2026-11-27"
+  },
+  {
+   "label": "原油（WTI）",
+   "symbol": "CL=F",
+   "unit": "ドル",
+   "digits": 2,
+   "value": 83.5999984741211,
+   "change": 0.5199966430664062,
+   "change_pct": 0.6258986899444707,
+   "date": "2026-11-29"
+  },
+  {
+   "label": "金",
+   "symbol": "GC=F",
+   "unit": "ドル",
+   "digits": 1,
+   "value": 3693.5,
+   "change": 53.89990234375,
+   "change_pct": 1.4809292476516633,
+   "date": "2026-11-29"
+  },
+  {
+   "label": "米10年債利回り",
+   "symbol": "^TNX",
+   "unit": "%",
+   "digits": 2,
+   "value": 4.935999870300293,
+   "change": 0.08799982070922852,
+   "change_pct": 1.8151778013420383,
+   "date": "2026-11-27"
+  },
+  {
+   "label": "恐怖指数（VIX）",
+   "symbol": "^VIX",
+   "unit": "",
+   "digits": 2,
+   "value": 23.809999465942383,
+   "change": -2.989999771118164,
+   "change_pct": -11.156715881481905,
+   "date": "2026-11-27"
+  }
+ ],
+ "outlook": {
+  "nikkei_close": 59465.2890625,
+  "futures": 59520.0,
+  "diff": 54.7109375,
+  "diff_pct": 0.09200482897258055
+ },
+ "previous_top": {
+  "taken_at": "2026-11-20T17:15+09:00",
+  "timing": "close_pm",
+  "rows": [
+   {
+    "code": "4586",
+    "name": "メドレックス",
+    "sector": "医薬品",
+    "market": "スタンダード",
+    "price": 107.0,
+    "change": 30.0,
+    "change_pct": 38.96,
+    "trading_value": 5173570000.0
+   },
+   {
+    "code": "3624",
+    "name": "アクセルマーク",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 185.0,
+    "change": 46.0,
+    "change_pct": 33.09,
+    "trading_value": 4323250000.0
+   },
+   {
+    "code": "9258",
+    "name": "ＣＳ－Ｃ",
+    "sector": "サービス業",
+    "market": "グロース",
+    "price": 244.0,
+    "change": 38.0,
+    "change_pct": 18.45,
+    "trading_value": 4050000.0
+   },
+   {
+    "code": "3416",
+    "name": "ピクスタ",
+    "sector": "小売業",
+    "market": "スタンダード",
+    "price": 966.0,
+    "change": 150.0,
+    "change_pct": 18.38,
+    "trading_value": 385050000.0
+   },
+   {
+    "code": "5240",
+    "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎｏｌｏｇｙ",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 133.0,
+    "change": 17.0,
+    "change_pct": 14.66,
+    "trading_value": 488310000.0
+   },
+   {
+    "code": "5133",
+    "name": "テリロジーホールディングス",
+    "sector": "情報・通信業",
+    "market": "スタンダード",
+    "price": 414.0,
+    "change": 37.0,
+    "change_pct": 9.81,
+    "trading_value": 1606780000.0
+   },
+   {
+    "code": "3664",
+    "name": "ＷＩＺＥ",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 15.0,
+    "change": 1.0,
+    "change_pct": 7.14,
+    "trading_value": 479230000.0
+   },
+   {
+    "code": "446A",
+    "name": "ノースサンド",
+    "sector": "サービス業",
+    "market": "グロース",
+    "price": 2389.0,
+    "change": 154.0,
+    "change_pct": 6.89,
+    "trading_value": 4540530000.0
+   },
+   {
+    "code": "6573",
+    "name": "ＣＲＡＶＩＡ",
+    "sector": "サービス業",
+    "market": "グロース",
+    "price": 17.0,
+    "change": 1.0,
+    "change_pct": 6.25,
+    "trading_value": 85860000.0
+   },
+   {
+    "code": "3815",
+    "name": "メディア工房",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 434.0,
+    "change": 25.0,
+    "change_pct": 6.11,
+    "trading_value": 16840000.0
+   }
+  ],
+  "details": {},
+  "file": "2026-11-20_1715_close_pm.json"
+ },
+ "news": [
+  {
+   "label": "アメリカの市場",
+   "items": [
+    {
+     "title": "話題株ピックアップ【昼刊】：ＭＡＲＵＷＡ、古河電、キオクシア(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXc3YUVfX0wxYm9sSHZvMGJBNlpzZWx4dE5WS05PWnFKRndLbWVfRHZnYVNFa0JoYmdfOEt6Z2I5dkFhajc5YV85c2tGNm0wYXlCVndBQ0hBaUY3WmpKejhsMnlPbkNmN2d2VmdtRnpubTRNOXBmRmZpSlJUWjk2U2RSSk40WDA?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-11-30T11:38+09:00"
+    },
+    {
+     "title": "30日のインド市場見通し：買い先行か、米ハイテク株高や高成長観測で(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYU9DNUc1aS1WWlpfWGRoc2JmU01HcGZnbkw1Tnl5Q3VNbUplc2FVVlZfUGRxVjBCT3l4emJJcXpJcnVWWGxPb2Q4RDgyQVpPSXhFV1Q2OFlvZFVvYTBybkRncmdJLW5SVzI2U1FZLWRZRnhFcGZsYXlGbllUZmxYb042Qi1UVTA?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-11-30T11:34+09:00"
+    },
+    {
+     "title": "eMAXIS Slim米国株式(S&P500)【03311187】：基準価格・投資信託情報",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEMU9Tck5nc1F6c2FMaUVWSm52cXRNVUY1b0cwYXZHZlFpRHlQNlZtTHp2eGZBZFAzQTVhaW9LVlNhREtGT0dQNnl3X25HRlRaNUF4RA?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-11-30T10:51+09:00"
+    },
+    {
+     "title": "海外市場ビュー&米国株ピックアップ（11月30日）",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zVGdsazdyQnpzdDZ0SW4yVlM2eFhwMF84b0ttUHpBUy04VVB6ZVRXb3l6REZWMzFOX0F4MUxEVmNsSHdFVl9JMjlBR05UX0J6TWhPc3I1bHhhUWcxVVEzZHEwYVBTaDhCakJnQ0xFeW9tNkgtSzNxTzVzTk9vUQ?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-11-30T10:16+09:00"
+    }
+   ]
+  },
+  {
+   "label": "日本の市場・見通し",
+   "items": [
+    {
+     "title": "株価指数先物【昼】 6万円の大台が射程に入るなかで強弱感は対立 投稿日時： 2026/11/30 11:59[株探]",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4xenMzLWl0Y3BkSEMydmNmbGt6ZFpnUnBaUXV2MGpuTE8xOXVUT0xPY3NXZFRUWUFCMmZBWnJEYlNSTHFfaHc?oc=5",
+     "source": "みんかぶ",
+     "published": "2026-11-30T11:59+09:00"
+    },
+    {
+     "title": "好決算なのに売られすぎ！米中間選挙ショックで\"バーゲン化\"した電力インフラ・重電株 厳選20銘柄【2026年12月版】",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tc0FZanQ4YXBqTEh3cTBsYVNXcXU3T2p1NXN6Y1poWkpZbnBTcGlIbTNRdE50ZTlmZEZRTV9hTVoyNVVrVEFkc1IxN0ZnS1dzRVBJZUhwZlMwVkE?oc=5",
+     "source": "note",
+     "published": "2026-11-30T11:30+09:00"
+    },
+    {
+     "title": "次世代通信関連 世界株式戦略ファンド(予想分配金提示型)【64311215】：基準価格・投資信託情報",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14SVJjbk1Wb0h3VW1pUUMzbFVMOVJRZlRnMm45bzQ2VndhWTNSeFZrelRnLXJRZHlGLUpFZENEb1NpUlNEdXgycXByWXd6Z0RSakhMTg?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-11-30T11:29+09:00"
+    },
+    {
+     "title": "スペイン総選挙 8年ぶり政権交代か 野党が下院で過半数の見通し",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsZjJKYWZ1SXdJQVhwUmhrQlpsSF9lRGdLTVl3M3ZBWm5IeGRPQV9YSmhwb2hGZXlhV0trYjNUVXk5OGg1bnJpVXB3cDZSczQ?oc=5",
+     "source": "khb東日本放送",
+     "published": "2026-11-30T11:23+09:00"
+    }
+   ]
+  },
+  {
+   "label": "会社の発表・決算",
+   "items": [
+    {
+     "title": "先週の話題レポート: 利益成長の加速が見込まれる出遅れ株(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUmdRNmc3NTljZHlaQVVkcjY0WTZMamd5NVEtSUhZWGE4VFc0dk9tS1kzUFdneEJFbDg4UndWakdsTnQyUXFSVDgxMmlLTTlGNVhyUGxOYm1OaVQyT0ZXQS1lcUtSU0hSN3Zub2F2X1R3aHRpczZ2RnF0VHVZdFJsV2FTcjZtV1E?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-11-30T11:30+09:00"
+    },
+    {
+     "title": "キオクシア株が8割安から急反発、エヌビディア協業発表 半導体相場の「多極化」を映す",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wc1M5TFBuVGtZS3luUDh2UkVqdVhlQ3FoMnczLVZRS0QzVXlLUHIteUJqNHRyOHkwZWRMaWdVeFJ6cW9RMm1zblc3d1dlbTM1bTczaTBsVG9vc2t6RkJvbHZ6SUd3RXRfTktDdW5lVmVRVDlm?oc=5",
+     "source": "BigGo ファイナンス",
+     "published": "2026-11-30T10:56+09:00"
+    },
+    {
+     "title": "京成電鉄株が一時2.6%高 27年3月期配当積み増し、OLC株の売却益で",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCYkVuQmpGVUhuQmJnaUZwS1NCMy01S2wxYS1LOUw2aTFISV9UeF9kT0JJN0VHNllva1VxME5SR2hkYl9qUDJmbEFPWjJJdWdKX1dfbGxtVkVMd185dVJacHFZWXJ6SWhWcmRUTA?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-11-30T10:38+09:00"
+    },
+    {
+     "title": "エヌビディアCEOを米議会が聴取へ 日銀総裁の名古屋での発言に注目 今週の株価は？",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UT0Q0NUJtLThBT1Y0dnk4dDgzdzNCd0RtTUpxMTJhVGlPd2dVN2xGZm5XX3JQZnVDZ3VJcThzZ1hrOHhiSVI2MzR2cHhtSjV3N28tS2ZVQVBUY05zQUhRUEhMaS1GaFlwd2x0Z3JWcjZoZw?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-11-30T10:23+09:00"
+    }
+   ]
+  }
+ ]
+}
