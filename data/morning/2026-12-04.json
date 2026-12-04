@@ -1,5 +1,5 @@
 {
- "created_at": "2026-12-04T06:23+09:00",
+ "created_at": "2026-12-04T19:57+09:00",
  "us_market": [
   {
    "label": "NYダウ",
@@ -36,9 +36,9 @@
    "symbol": "^SOX",
    "unit": "",
    "digits": 0,
-   "value": 10002.2939453125,
-   "change": 375.494140625,
-   "change_pct": 3.900508458087626,
+   "value": 10002.2900390625,
+   "change": 375.490234375,
+   "change_pct": 3.900467881259617,
    "date": "2026-12-03"
   }
  ],
@@ -48,39 +48,29 @@
    "symbol": "USDJPY=X",
    "unit": "円",
    "digits": 2,
-   "value": 160.86399841308594,
-   "change": 0.15399169921875,
-   "change_pct": 0.09581960847835358,
-   "date": "2026-12-03"
-  },
-  {
-   "label": "原油（WTI）",
-   "symbol": "CL=F",
-   "unit": "ドル",
-   "digits": 2,
-   "value": 84.26000213623047,
-   "change": -2.7299957275390625,
-   "change_pct": -3.1382869233016475,
-   "date": "2026-12-03"
+   "value": 161.0709991455078,
+   "change": 0.4929962158203125,
+   "change_pct": 0.3070135428425935,
+   "date": "2026-12-04"
   },
   {
    "label": "金",
    "symbol": "GC=F",
    "unit": "ドル",
    "digits": 1,
-   "value": 3765.0,
-   "change": 85.5,
-   "change_pct": 2.3236852833265376,
-   "date": "2026-12-03"
+   "value": 3667.199951171875,
+   "change": -103.699951171875,
+   "change_pct": -2.7500054060682344,
+   "date": "2026-12-04"
   },
   {
    "label": "米10年債利回り",
    "symbol": "^TNX",
    "unit": "%",
    "digits": 2,
-   "value": 5.075999736785889,
-   "change": -4.76837158203125e-07,
-   "change_pct": -9.393954647496372e-06,
+   "value": 5.076000213623047,
+   "change": 0.0,
+   "change_pct": 0.0,
    "date": "2026-12-03"
   },
   {
@@ -88,17 +78,17 @@
    "symbol": "^VIX",
    "unit": "",
    "digits": 2,
-   "value": 18.450000762939453,
-   "change": 0.07000160217285156,
-   "change_pct": 0.3808574829659017,
-   "date": "2026-12-03"
+   "value": 20.420000076293945,
+   "change": 1.960000991821289,
+   "change_pct": 10.617557362014796,
+   "date": "2026-12-04"
   }
  ],
  "outlook": {
-  "nikkei_close": 60632.73046875,
-  "futures": 61755.0,
-  "diff": 1122.26953125,
-  "diff_pct": 1.850930219658209
+  "nikkei_close": 59944.73046875,
+  "futures": 60405.0,
+  "diff": 460.26953125,
+  "diff_pct": 0.7678231725304796
  },
  "previous_top": {
   "taken_at": "2026-12-03T17:39+09:00",
@@ -213,28 +203,28 @@
    "label": "アメリカの市場",
    "items": [
     {
-     "title": "上海総合の指数情報・推移",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zMWx0VTFVaVVGaUpJMzFWU2tYRGpqazJ1M1FJVnViUVU0djVkTW16eE1Hc3RROWdoLXJaVUVydk5TakQxZXBRMWhvcUp3dWVZd3J6RFZR?oc=5",
+     "title": "TOPIXの指数情報・推移",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-04T03:43+09:00"
+     "published": "2026-12-04T18:47+09:00"
     },
     {
-     "title": "[FT]株式依存と市場リスクが揺るがす米国人の老後",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oVldOclVvbWYyOTh4VTBKNEloTGwxZkRXS3hkNVVRYjR6eTY1elRZV0VOa2VnOHR2SHl5UTZLMVNtZmMxYXljQVoyOXd1d05ZZ0xfR2dkQkFTZThaX2ZpWjhwaHhXYmphQlU5Qw?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-04T02:00+09:00"
+     "title": "アジア株市況－上海総合指数は続落 中国景気の先行き不安が重荷(トレーダーズ・ウェブ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTUZUZkxXdi1EblRQck5kOHJrd1N4MjJGdVBwdHAyaWFyUEhUWENWd2xZU2NXdUxQY0J5akt1bXJoei03WWhyZW9jWDR1eGlaMG9jVjBfS3pXRzFfRkVNUXBKOFJzZ2dKY3dqNHM5SnRBMlQ2THRjZ242RmJaS2VpUXRFaC1YTjQ?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-04T17:54+09:00"
     },
     {
-     "title": "＜必見＞ 寄り付き直前チェック・リスト！",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sZ2hwcXlEMG5VSzY5dnFoRk1WaWx2b1dPRGNRR3NYM21LN2ozRDNhVnptRE03cFRlY0hxWlRuek51b2tIVnU2M1dVRVUxOEdZMnlKMF9pRUFMc1Bjd2pWVQ?oc=5",
-     "source": "株探",
-     "published": "2026-12-03T20:30+09:00"
+     "title": "4日の出来高ランキング （本土B株市場）(トレーダーズ・ウェブ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0tQUjNOak5PT2RTWmpwQzAzWlQwRUVad25hM01ld3VUZWJOTDM0eTNPVlR3TTNIeElINm0za2l6cThVdlFKd2tVV25qVjhENDNLWERNT3V5ODBJcGJRaVBMdm9iWHNiU3NubHZfTW1RWWNmQlNTLXh0V3FfcGVPZlBDeWU3SW8?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-04T17:44+09:00"
     },
     {
-     "title": "マーケットカレンダー",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNblhfMjdGNWFBaTM1UGV5cW0zMnNZUGdKU3hSTUYtakFSbkJxdUt1ZTFZWVZZRHlGejFxSjd5S1I1ZHkxdU95QnBWTGtvdW9rNjRFekpYQjZOYW1zZ0lrdmlXRi1BTzZDLW9PVUxoWFFKYjhhNnV1c0VNZ05OWGQ4TWF1WXBsMzdJVEFqcWUtTHZLUQ?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-03T18:04+09:00"
+     "title": "4日の値下がりランキング （本土B株市場）(トレーダーズ・ウェブ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYWZwZVphSkNqRWN2cGxoUEZvSzllYUl4QTVJbUtnNFpQMzZpVHRmWjRLUmc1TWtiNFVHWF9IeUFLdFNVUDBrT1FMWGs2bUNSdXZrLTdNY3F3YU9BTlBMZG9CU2F5UVk3UGRCTnNYVURHcUQ4eFh1Nk0yd0FPN3VCaTByazJvaG8?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-04T17:43+09:00"
     }
    ]
   },
@@ -242,28 +232,28 @@
    "label": "日本の市場・見通し",
    "items": [
     {
-     "title": "ダラー・ゼネラルが決算 既存店売上高が予想下回る 株価は小幅安＝米国株個別",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XN1U5dG41Q0Z2VGZReHRfLUxYUXRQb2dKcTVPY29KLTBDY0JaZjkyeWRRUTZ2U0RpdndqLUtCSWFtaEdoTVRuYXVyLXJLTHVVMGc?oc=5",
-     "source": "株探",
-     "published": "2026-12-04T01:25+09:00"
-    },
-    {
-     "title": "【見通し】NY株見通しー軟調か エヌビディア議会証言と新規失業保険申請件数などに注目",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PUGZGWXpPR0ZlSU82cHRDU25yVXVsbmNTQncxR2dYRzNHSlRWeWpyaENlTk9IS3d2TGw2SVc4a0NabEhnc1FydU9xMUxrS09TRVN1ZXFjQllnalRIUWY1Vk15aw?oc=5",
+     "title": "【ドル/円、今夜から来週の見通し】ドル/円、164円ターゲット…今夜は米11月雇用統計、来週はFOMC！注目ポイントを解説＿2026/12/4",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1alFzYnc1cWcxM1BIbnltR00wZmtqSVBlR3J5cThDRnN1LXlaOTVOcm5ycHJhdjRIUFZoMndwNjBmZ0xYRnc4d0FRQ2lLdWlMaVRWMms4WVluLTdrWXdKblM5QQ?oc=5",
      "source": "外為どっとコム",
-     "published": "2026-12-03T20:55+09:00"
+     "published": "2026-12-04T18:59+09:00"
     },
     {
-     "title": "オッペンハイマー、CRPOの見通し軟化でセールスフォースの目標株価を$225に引き下げ",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UemVNRWFBSzB4d1VXcGwzZ0kwdWFOR3F3bDItN2ZlaFlpVjhtRG05LUtTNUFYLWI2RWtMaHZEMTlRSzRuLTFlbkJRZTM0WHUwZ0VGUGFQakpiYjZVX2pCREFBb2FSZ1RLSnhTbW9hZDdmX00x?oc=5",
-     "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-     "published": "2026-12-03T20:39+09:00"
+     "title": "来週の日経平均見通し（12/7～12/11）｜オープンAI報道で6万円割れ！AI株安再燃か？米雇用統計・FOMC・米CPIに注目 2026年12月4日",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKeXhrZEpBME1KeHlvZTl4Vm5PTTA5UmpZVjhOeTQtSlJ4ejlnTm85SXpONjRwZmxoWm1WV3lRTHJzOE4wQ0JBNVJteGRPc1pVYUpHanUyM1YzQThGMC1NU0d0UQ?oc=5",
+     "source": "外為どっとコム",
+     "published": "2026-12-04T17:28+09:00"
     },
     {
-     "title": "良品計画やF＆LCが月次不調、レノバは住友林業と資本提携解消/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月3日号（ダイヤモンド・ザイ）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KMkpZYnp1eVJfOU9uaFFOODN1R1FJOUxqSm9FTzFqaERfNEhrSFZMVWp5clkwWmJWSDB0X1BWUGxxeG1RYWx4QTUzd2UzS2J1dnc5Q1U4SGp2LTVaQjZDQVE3eUQxcVMxSE1HWlNFQ250QVNpTDh2YjJoODAyaW8?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-03T20:10+09:00"
+     "title": "ビ哩ビ哩（ビリビリ）",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92TDF6MTNOTFZSRFdTWHVPTTE2SGlmempZTllxUlhEYmpTS1V6RDZlRTdLZlhSWGZNbDdHWFFGQllUWGJsdG1iS2RwSmZmNU1LaS1McVRSeU9TQQ?oc=5",
+     "source": "トウシル",
+     "published": "2026-12-04T16:00+09:00"
+    },
+    {
+     "title": "【これからの見通し】米雇用統計待ちの市場、ＡＩ収益化懸念が重石に",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RZ1J1U09TUzhIRDVXUjJ4MV8zTUx5SlQ3WTFxa29QZF94Z2JybU93RGIyWi16WlNyTXN1a24tYmhobTFJeXpzNA?oc=5",
+     "source": "みんかぶ FX/為替",
+     "published": "2026-12-04T15:35+09:00"
     }
    ]
   },
@@ -271,28 +261,28 @@
    "label": "会社の発表・決算",
    "items": [
     {
-     "title": "Marvell Rises 5% as Chip Stocks Rebound, but Investors Still Doubt the Lumentum Math",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjdrRC1CU3cyYzhVck1mVGZ4c3NDRldoN2lrOF9fRkZ1em1KSXZ3NXBqa2YxNmM3UHRBYTVzVnRDWGNucXV6NnFRcHMxNi15VzFyVFc4LW1Rdkw1aXdpZDJuUU5XWjJEZ0g5TGZ6Z1lNbDRvRWcwVkhVbW01T091S25FT3B5Nk13M0x3TWRya0JoMkJhZXMzNzRuQkx6MTJjN2k4MkUzNXlqTlN6SUlpa1hB?oc=5",
-     "source": "TIKR.com",
-     "published": "2026-12-04T06:20+09:00"
+     "title": "キオクシアがＰＴＳで急伸、上限２５．０％相当の自社株取得枠設定",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLcElwaE5sZWl5UkZVbUtCcHNmTlVEVjFLUXFkcDRqS1B5cEdJY3FZUEZycXF2WTEwNk1pWjJ6UWwtZGxUakRHb2cxeVZlMUFlTlE?oc=5",
+     "source": "株探",
+     "published": "2026-12-04T19:31+09:00"
     },
     {
-     "title": "アルタ・ビューティの株価が約2%上昇、決算と売上高がアナリスト予想を上回る",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lem13QnBxcHdpd1l2dGFhVExqakVEeVZ2Z085VFF0VDQ5ekJxYmdNbHVqN3ZxTW4xTUkwbjBIN09JMFktTGxQZjZ3NXlKTEtJekJ6eC1Eekc2b2VHOElFTS00ZXN6QkZJV3lpNkdhQW4?oc=5",
-     "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-     "published": "2026-12-04T06:12+09:00"
-    },
-    {
-     "title": "ルルレモン株、今年41%下落：12月8日の決算発表を前に「深い割安」か「罠」か",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iVHdxNEJPMFJEM3dwc0pOWTg2VVFlWEtCUzFxXy01cmsxM1lCX0phMHFyYlJRUEJCV2FWVTIzNVlCS2lNUnRHTk9JZ0hCV244UUtsUHB4eEpMNno2cExuOHMyT1M2cFhXQ0NJR2NXWmhBWVJP?oc=5",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-04T06:05+09:00"
-    },
-    {
-     "title": "本日の決算発表予定 … 京王、サイバＳＯＬ、カナモトなど 12社 (12月4日)(株探ニュース)",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHFXa3FZaUFMYmNSWDNSanBvRFhHX0hPVUViNHlzbkVlT1BiTHdhb25wcldwT2ZfdWVScGxtVG1NaldUWXRRWUhNOUNMT3RweURNQTUwREttUURocnk0UzhGQ3dfa2drSldpeUFUb3NTai1pOW03Q0xGVS1xV3NIcTdMSVMyRkE?oc=5",
+     "title": "本日の【イチオシ決算】 カナモト、日本ハウス、トミタ電機 (12月4日)(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHpHbzFScFJ0WVZzaVBhMEJZbkZGaXdNYXRVSVJibTVNemkwS3JBTGxtQnVCRlpHRmZnZTBrVmstNkhnYnBFNHF1YWdrX2NYd3ZjaEg3Z1FuRC1HMVY4MFRVWkdnNHlPZzZsNkhCMlZlRDlhNnd1TmJPVkxDMzBwZnJIRWJvaHc?oc=5",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-04T06:00+09:00"
+     "published": "2026-12-04T19:08+09:00"
+    },
+    {
+     "title": "スティーフェルがシエナの目標株価を$425に引き下げ、バリュエーション再評価を反映",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EVnd2NkplUzJkeW56THdYOXlFRHRVVFdNQ2pJTmdadl9XNGNIVEZfR2I0STd4Rmlvc1ByRzIzdk9GeEV5bGkxd05jbl93NEQyRnhZcDl2LWFRNlN5ejZQU05mTGoyTEdRVVJ2dmUyRnlYTzRP?oc=5",
+     "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+     "published": "2026-12-04T19:07+09:00"
+    },
+    {
+     "title": "トゥルーイスト、好調な第3四半期決算を受けPagerDutyの買い推奨を維持",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16dUlBa3lXcnhMWEFkOVNISXZOQjhjOHo1MlBOdVJxamxKRGNoVGgtaE54N2ttWHMxN3BoV29JbndLNFF1VE1QcW5RRF8tdGtlblpyZzVyMy10VnZIQ1JwMGx0MkFkWW9NcDBPb29reVZqUVhG?oc=5",
+     "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+     "published": "2026-12-04T19:01+09:00"
     }
    ]
   }
