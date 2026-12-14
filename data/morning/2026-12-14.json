@@ -1,0 +1,300 @@
+{
+ "created_at": "2026-12-14T18:53+09:00",
+ "us_market": [
+  {
+   "label": "NYダウ",
+   "symbol": "^DJI",
+   "unit": "ドル",
+   "digits": 0,
+   "value": 48993.87890625,
+   "change": -154.7109375,
+   "change_pct": -0.3147820476474439,
+   "date": "2026-12-11"
+  },
+  {
+   "label": "S&P500",
+   "symbol": "^GSPC",
+   "unit": "",
+   "digits": 0,
+   "value": 7066.169921875,
+   "change": 19.60009765625,
+   "change_pct": 0.2781509038466634,
+   "date": "2026-12-11"
+  },
+  {
+   "label": "ナスダック",
+   "symbol": "^IXIC",
+   "unit": "",
+   "digits": 0,
+   "value": 23587.9609375,
+   "change": 253.62109375,
+   "change_pct": 1.0869006599213193,
+   "date": "2026-12-11"
+  },
+  {
+   "label": "半導体株指数（SOX）",
+   "symbol": "^SOX",
+   "unit": "",
+   "digits": 0,
+   "value": 9167.83984375,
+   "change": 372.8896484375,
+   "change_pct": 4.239815350361398,
+   "date": "2026-12-11"
+  }
+ ],
+ "others": [
+  {
+   "label": "ドル円",
+   "symbol": "USDJPY=X",
+   "unit": "円",
+   "digits": 2,
+   "value": 161.86000061035156,
+   "change": 0.3000030517578125,
+   "change_pct": 0.18569141884827722,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "原油（WTI）",
+   "symbol": "CL=F",
+   "unit": "ドル",
+   "digits": 2,
+   "value": 78.11000061035156,
+   "change": 0.910003662109375,
+   "change_pct": 1.1787612669460046,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "金",
+   "symbol": "GC=F",
+   "unit": "ドル",
+   "digits": 1,
+   "value": 3714.60009765625,
+   "change": -29.099853515625,
+   "change_pct": -0.7773019711827089,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "米10年債利回り",
+   "symbol": "^TNX",
+   "unit": "%",
+   "digits": 2,
+   "value": 4.882999897003174,
+   "change": -0.046000003814697266,
+   "change_pct": -0.9332522771417495,
+   "date": "2026-12-11"
+  },
+  {
+   "label": "恐怖指数（VIX）",
+   "symbol": "^VIX",
+   "unit": "",
+   "digits": 2,
+   "value": 22.8700008392334,
+   "change": -0.37999916076660156,
+   "change_pct": -1.6344049925445248,
+   "date": "2026-12-14"
+  }
+ ],
+ "outlook": {
+  "nikkei_close": 58683.55859375,
+  "futures": 58935.0,
+  "diff": 251.44140625,
+  "diff_pct": 0.4284699365126432
+ },
+ "previous_top": {
+  "taken_at": "2026-12-03T17:39+09:00",
+  "timing": "close_pm",
+  "rows": [
+   {
+    "code": "3628",
+    "name": "データホライゾン",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 1863.0,
+    "change": 552.0,
+    "change_pct": 42.11,
+    "trading_value": 1598830000.0
+   },
+   {
+    "code": "5341",
+    "name": "ＡＳＡＨＩ　ＥＩＴＯホールディングス",
+    "sector": "ガラス・土石製品",
+    "market": "スタンダード",
+    "price": 169.0,
+    "change": 50.0,
+    "change_pct": 42.02,
+    "trading_value": 20230000.0
+   },
+   {
+    "code": "3858",
+    "name": "ユビキタスＡＩ",
+    "sector": "情報・通信業",
+    "market": "スタンダード",
+    "price": 439.0,
+    "change": 80.0,
+    "change_pct": 22.28,
+    "trading_value": 978790000.0
+   },
+   {
+    "code": "9256",
+    "name": "サクシード",
+    "sector": "サービス業",
+    "market": "グロース",
+    "price": 925.0,
+    "change": 150.0,
+    "change_pct": 19.35,
+    "trading_value": 267700000.0
+   },
+   {
+    "code": "4069",
+    "name": "ＢｌｕｅＭｅｍｅ",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 516.0,
+    "change": 80.0,
+    "change_pct": 18.35,
+    "trading_value": 9490000.0
+   },
+   {
+    "code": "4890",
+    "name": "坪田ラボ",
+    "sector": "医薬品",
+    "market": "グロース",
+    "price": 228.0,
+    "change": 35.0,
+    "change_pct": 18.13,
+    "trading_value": 215640000.0
+   },
+   {
+    "code": "4395",
+    "name": "アクリート",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 708.0,
+    "change": 100.0,
+    "change_pct": 16.45,
+    "trading_value": 759610000.0
+   },
+   {
+    "code": "2666",
+    "name": "オートウェーブ",
+    "sector": "小売業",
+    "market": "スタンダード",
+    "price": 195.0,
+    "change": 26.0,
+    "change_pct": 15.38,
+    "trading_value": 157930000.0
+   },
+   {
+    "code": "4498",
+    "name": "サイバートラスト",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 1790.0,
+    "change": 238.0,
+    "change_pct": 15.34,
+    "trading_value": 4369390000.0
+   },
+   {
+    "code": "7717",
+    "name": "ブイ・テクノロジー",
+    "sector": "精密機器",
+    "market": "プライム",
+    "price": 5470.0,
+    "change": 705.0,
+    "change_pct": 14.8,
+    "trading_value": 2709840000.0
+   }
+  ],
+  "details": {},
+  "file": "2026-12-03_1739_close_pm.json"
+ },
+ "news": [
+  {
+   "label": "アメリカの市場",
+   "items": [
+    {
+     "title": "〔中国・香港株式〕堅調＝当局が市場安定にコミット（14日）(時事通信)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUxZMG5iQTB2OGY0X295UGgyUzJBODI4bzVqX2kza19yQ1Z1R2JJSGhWY19LbV9OM0ZpZFpqV1RLMWNfZnlMck93YWNCZUlOcDZtUktWa18xWkRiMTBjSk8wRTNwY1M5VlBqMS11RHZYaWoyU25iOF9XYUJIM2pnZlgxVXRIdGc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-14T18:02+09:00"
+    },
+    {
+     "title": "米国株式市場は2018年の悲観的な結末を繰り返すのか？タカ派的なFRBとテクノロジー株の売りが衝突し、クリスマス・ラリーの実現は不透明感を増しています。",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNFczcmZONWFNOFQxYnhRbmFtUXFIUk5WT2F4VHdqaVBMeEFobzlUajJPN2RQX3J6RXVSUm13MzExdFlRbWkyWUhrS04yaGZmUzljdzcycC1WYWI3N256b09VM3VwQ0FKVDhKdHptQm1uM2tmVlAzOEhVLXVBY2xZU1JNdzN3LVNNWm1YX2Y5NHBKZk0yZ082bDV6ME5OMEMyMl8tVzhlcw?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-14T18:00+09:00"
+    },
+    {
+     "title": "欧州株市況－まちまち 独DAXは上昇 自動車株が高い(トレーダーズ・ウェブ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObkdIaUNaQlFXLTBmUHZuWFdDNExValZZUmltb2hNNWVzNExULUp0Z3dSUUtsSWpCWGtuSlI5Tk15c2lxSnFHa3JBMm9pNFJFeWk3cVhlZlMtRkt5VUQyZTkzeWNJYXVyVU9aNUlvcngxTjlfQVBiUC1rNl96VE5tNEE0d3k1U0E?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-14T17:51+09:00"
+    },
+    {
+     "title": "14日の出来高ランキング （本土B株市場）(トレーダーズ・ウェブ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZzd5RUFHMGIteThDWEJEejNCY1pNa05feEZYbVJaNnZ2SVo1dS1IV1lqOTAtZl9PdFllQjN0WC1WNnhUUHg4bWlQT19pbWJ2bDZvV1EzcG05MmpHRVB4VFZxUWlGRHV1M3BvejBMbnY4Z0I5b1h0T1VOeW10M3Q3QzBmVGsyb2s?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-14T17:32+09:00"
+    }
+   ]
+  },
+  {
+   "label": "日本の市場・見通し",
+   "items": [
+    {
+     "title": "次世代通信関連 世界株式戦略ファンド(予想分配金提示型)【64311215】：基準価格・投資信託情報",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14SVJjbk1Wb0h3VW1pUUMzbFVMOVJRZlRnMm45bzQ2VndhWTNSeFZrelRnLXJRZHlGLUpFZENEb1NpUlNEdXgycXByWXd6Z0RSakhMTg?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-14T17:56+09:00"
+    },
+    {
+     "title": "レイモンド・ジェームズ、業績成長見通しを理由にメドトロニック株を格上げ",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tUzE2SEg4TGpRWEFUV2xRNkQxVVh4R1dpYjN6OFlBWUp3amktSzJjNWQtY3JIRjg3QkMzSXpyVTc1NzktcGgxaWFJMTVQNVFOa0ktbmFENDFiM0VQRzU0aEJVMGdqUmJCbTFwWGxIN25hSjM0?oc=5",
+     "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+     "published": "2026-12-14T17:43+09:00"
+    },
+    {
+     "title": "アライアンス･バーンスタイン･米国成長株投信Dコース毎月決算型(為替ヘッジなし)予想分配金提示型の基準価額・投資信託情報",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zckZSdHVvbExXV2xBc3Qtdk51MGlVVU9UNHZWeVRPMnRTNFJ6RTlfMjByUlZ6UEc4WGhvVURYd2RIRW5Oa0hXeXVMd0xETDdqamdPZw?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-14T17:35+09:00"
+    },
+    {
+     "title": "欧米為替見通し:ドル・円は伸び悩みか、ドル買い継続も米インフレ圧力を注視",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3BIYWZvbjBQZjRzMFVwcnB5RXM0YTU3d0JDdnpZdzc2Q2RXLWhCV0RaTnlQaExEcmhGQlZPN3RHQWkwc19Pa00xNUZKQ2F2QVVKaG0ydFo4dlZvUlBfUkRMV1ZvRm5BYTJiX3VDSlhwZ3hNM0IwWFBhdEhDZmVhZzZWZEpZNXPSAYwBQVVfeXFMTmpVelI1VXJJNUF2Y3ZvV2s5OFZVd3FLZWthLXNQa1pMY2ZoYUNSbDBLelQ1X1Vlek5ZWG8wajMxVWNiSHM2cmpxSXNPZDItbjgyWktZY0hOVmpMRDgwY09pcy01UTJ6Qll3YnpQYVdEREZ2WmVFZnlaMDUxWTRPbXRuMW9WUGo4eWdpSmE?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-12-14T17:25+09:00"
+    }
+   ]
+  },
+  {
+   "label": "会社の発表・決算",
+   "items": [
+    {
+     "title": "オラクル第2四半期決算が注目の的、アナリストが目標株価を引き下げる中、AIセンチメントはAstra投入が鍵に",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPMU5UVFU0U0k1SFppZmpETVV0QlVxdUxrSFRRUnhSRHJLaVYySFRYd3dDMHNqbTB2aHpFUHBJUFNuamk4REtkVURWT29BUng5ZUZqQkFpVGxvLW9ES2ljZXdDbmJMUjNKRnpvcDdUZ1N0WnNn?oc=5",
+     "source": "BigGo ファイナンス",
+     "published": "2026-12-14T18:35+09:00"
+    },
+    {
+     "title": "Oracleが決算発表、G20サミット開幕――市場を動かす要因",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13Q3lJYUQwWWlVb012QWNCY1dYa2R4WmsxUFc5di1aRV83d0xwc183RUdVa0tUZDFmYVozWDhSXzR2UjVNUmlNSkZDV256VHJFNWtEekxLZDlPVnJZeUx4elA4TjhkNHMzbEE?oc=5",
+     "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+     "published": "2026-12-14T18:07+09:00"
+    },
+    {
+     "title": "(株)ＴＢＳホールディングス【9401】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMl9YTTVZYzU2Y3Fib0FuOEQxQXZxd1hvQmNhYlZZWVpudGhETlludldjODhpdzdrN1hwZkI5UGFOTFJjVFFLbnJDVlJqZnB2cVE?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-14T17:56+09:00"
+    },
+    {
+     "title": "(株)Ｓｋｙｆａｌｌ【625A】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IcWZpOW91V2JFZ05JTUdWUFMyZS11ZkxELU5nMkUyaTlBeTFIUzJDUWdQd1NkNlhqT2dXV0tWUHRscHR5R3lyNkJBbmVUd2t4SXc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-14T17:26+09:00"
+    }
+   ]
+  }
+ ]
+}
