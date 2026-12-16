@@ -1,45 +1,35 @@
 {
- "created_at": "2026-12-16T00:57+09:00",
+ "created_at": "2026-12-16T18:43+09:00",
  "us_market": [
   {
    "label": "NYダウ",
    "symbol": "^DJI",
    "unit": "ドル",
    "digits": 0,
-   "value": 48020.890625,
-   "change": -478.66015625,
-   "change_pct": -0.9869372984688596,
-   "date": "2026-12-15"
+   "value": 48499.55078125,
+   "change": -494.328125,
+   "change_pct": -1.0089589475981264,
+   "date": "2026-12-14"
   },
   {
    "label": "S&P500",
    "symbol": "^GSPC",
    "unit": "",
    "digits": 0,
-   "value": 6947.3798828125,
-   "change": -37.2001953125,
-   "change_pct": -0.5326046075269097,
-   "date": "2026-12-15"
+   "value": 6984.580078125,
+   "change": -81.58984375,
+   "change_pct": -1.1546544259772085,
+   "date": "2026-12-14"
   },
   {
    "label": "ナスダック",
    "symbol": "^IXIC",
    "unit": "",
    "digits": 0,
-   "value": 23296.751953125,
-   "change": -11.998046875,
-   "change_pct": -0.05147443288464615,
-   "date": "2026-12-15"
-  },
-  {
-   "label": "半導体株指数（SOX）",
-   "symbol": "^SOX",
-   "unit": "",
-   "digits": 0,
-   "value": 8951.490234375,
-   "change": 65.41015625,
-   "change_pct": 0.7360968579500193,
-   "date": "2026-12-15"
+   "value": 23308.75,
+   "change": -279.2109375,
+   "change_pct": -1.1837010339291854,
+   "date": "2026-12-14"
   }
  ],
  "others": [
@@ -48,193 +38,193 @@
    "symbol": "USDJPY=X",
    "unit": "円",
    "digits": 2,
-   "value": 161.968994140625,
-   "change": 0.558990478515625,
-   "change_pct": 0.3463171215123628,
-   "date": "2026-12-15"
+   "value": 162.0749969482422,
+   "change": 0.3130035400390625,
+   "change_pct": 0.19349634202960875,
+   "date": "2026-12-16"
   },
   {
    "label": "原油（WTI）",
    "symbol": "CL=F",
    "unit": "ドル",
    "digits": 2,
-   "value": 76.12999725341797,
-   "change": -1.3899993896484375,
-   "change_pct": -1.793084945615464,
-   "date": "2026-12-15"
+   "value": 76.16000366210938,
+   "change": 0.0800018310546875,
+   "change_pct": 0.10515487530131651,
+   "date": "2026-12-16"
   },
   {
    "label": "金",
    "symbol": "GC=F",
    "unit": "ドル",
    "digits": 1,
-   "value": 3716.199951171875,
-   "change": 26.599853515625,
-   "change_pct": 0.7209413706521284,
-   "date": "2026-12-15"
+   "value": 3680.0,
+   "change": -58.10009765625,
+   "change_pct": -1.5542681078197451,
+   "date": "2026-12-16"
   },
   {
    "label": "米10年債利回り",
    "symbol": "^TNX",
    "unit": "%",
    "digits": 2,
-   "value": 4.866999626159668,
-   "change": 0.007999420166015625,
-   "change_pct": 0.16463099046895024,
-   "date": "2026-12-15"
+   "value": 4.859000205993652,
+   "change": -0.023999691009521484,
+   "change_pct": -0.4914948088418081,
+   "date": "2026-12-14"
   },
   {
    "label": "恐怖指数（VIX）",
    "symbol": "^VIX",
    "unit": "",
    "digits": 2,
-   "value": 25.010000228881836,
-   "change": 0.39999961853027344,
-   "change_pct": 1.6253539561556174,
-   "date": "2026-12-15"
+   "value": 24.260000228881836,
+   "change": -0.35000038146972656,
+   "change_pct": -1.422187617998305,
+   "date": "2026-12-16"
   }
  ],
  "outlook": {
-  "nikkei_close": 58683.55859375,
-  "futures": 58105.0,
-  "diff": -578.55859375,
-  "diff_pct": -0.985895551691407
+  "nikkei_close": 58033.109375,
+  "futures": 58280.0,
+  "diff": 246.890625,
+  "diff_pct": 0.4254306337519109
  },
  "previous_top": {
-  "taken_at": "2026-12-15T12:07+09:00",
+  "taken_at": "2026-12-16T11:50+09:00",
   "timing": "close_pm",
   "rows": [
    {
-    "code": "7771",
-    "name": "日本精密",
+    "code": "6721",
+    "name": "ウインテスト",
+    "sector": "電気機器",
+    "market": "スタンダード",
+    "price": 138.0,
+    "change": 35.0,
+    "change_pct": 33.98,
+    "trading_value": 1658990000.0
+   },
+   {
+    "code": "2667",
+    "name": "イメージ　ワン",
+    "sector": "卸売業",
+    "market": "スタンダード",
+    "price": 96.0,
+    "change": 20.0,
+    "change_pct": 26.32,
+    "trading_value": 621940000.0
+   },
+   {
+    "code": "5218",
+    "name": "オハラ",
+    "sector": "ガラス・土石製品",
+    "market": "スタンダード",
+    "price": 2119.0,
+    "change": 376.0,
+    "change_pct": 21.57,
+    "trading_value": 1785050000.0
+   },
+   {
+    "code": "7776",
+    "name": "セルシード",
     "sector": "精密機器",
-    "market": "スタンダード",
-    "price": 211.0,
-    "change": 50.0,
-    "change_pct": 31.06,
-    "trading_value": 443120000.0
+    "market": "グロース",
+    "price": 192.0,
+    "change": 34.0,
+    "change_pct": 21.52,
+    "trading_value": 2729130000.0
    },
    {
-    "code": "4260",
-    "name": "ハイブリッドテクノロジーズ",
+    "code": "3624",
+    "name": "アクセルマーク",
     "sector": "情報・通信業",
     "market": "グロース",
-    "price": 283.0,
-    "change": 55.0,
-    "change_pct": 24.12,
-    "trading_value": 918560000.0
+    "price": 164.0,
+    "change": 28.0,
+    "change_pct": 20.59,
+    "trading_value": 1245740000.0
    },
    {
-    "code": "4370",
-    "name": "モビルス",
+    "code": "3565",
+    "name": "アセンテック",
+    "sector": "卸売業",
+    "market": "スタンダード",
+    "price": 490.0,
+    "change": 66.0,
+    "change_pct": 15.57,
+    "trading_value": 580550000.0
+   },
+   {
+    "code": "212A",
+    "name": "フィットイージー",
+    "sector": "サービス業",
+    "market": "プライム",
+    "price": 3420.0,
+    "change": 429.0,
+    "change_pct": 14.34,
+    "trading_value": 3186760000.0
+   },
+   {
+    "code": "8918",
+    "name": "ランド",
+    "sector": "不動産業",
+    "market": "スタンダード",
+    "price": 9.0,
+    "change": 1.0,
+    "change_pct": 12.5,
+    "trading_value": 813190000.0
+   },
+   {
+    "code": "460A",
+    "name": "ＢＲＡＮＵ",
     "sector": "情報・通信業",
     "market": "グロース",
-    "price": 312.0,
-    "change": 55.0,
-    "change_pct": 21.4,
-    "trading_value": 449810000.0
+    "price": 1408.0,
+    "change": 137.0,
+    "change_pct": 10.78,
+    "trading_value": 273010000.0
    },
    {
-    "code": "3858",
-    "name": "ユビキタスＡＩ",
-    "sector": "情報・通信業",
-    "market": "スタンダード",
-    "price": 700.0,
-    "change": 100.0,
-    "change_pct": 16.67,
-    "trading_value": 701890000.0
-   },
-   {
-    "code": "4582",
-    "name": "シンバイオ製薬",
-    "sector": "医薬品",
-    "market": "グロース",
-    "price": 167.0,
-    "change": 22.0,
-    "change_pct": 15.17,
-    "trading_value": 6876430000.0
-   },
-   {
-    "code": "4579",
-    "name": "ラクオリア創薬",
-    "sector": "医薬品",
-    "market": "グロース",
-    "price": 887.0,
-    "change": 116.0,
-    "change_pct": 15.05,
-    "trading_value": 1254310000.0
-   },
-   {
-    "code": "3441",
-    "name": "山王",
-    "sector": "金属製品",
-    "market": "スタンダード",
-    "price": 1728.0,
-    "change": 208.0,
-    "change_pct": 13.68,
-    "trading_value": 701910000.0
-   },
-   {
-    "code": "286A",
-    "name": "ユカリア",
+    "code": "6049",
+    "name": "イトクロ",
     "sector": "サービス業",
     "market": "グロース",
-    "price": 815.0,
-    "change": 94.0,
-    "change_pct": 13.04,
-    "trading_value": 205220000.0
-   },
-   {
-    "code": "4395",
-    "name": "アクリート",
-    "sector": "情報・通信業",
-    "market": "グロース",
-    "price": 864.0,
-    "change": 95.0,
-    "change_pct": 12.35,
-    "trading_value": 1266110000.0
-   },
-   {
-    "code": "7793",
-    "name": "イメージ・マジック",
-    "sector": "その他製品",
-    "market": "グロース",
-    "price": 1851.0,
-    "change": 201.0,
-    "change_pct": 12.18,
-    "trading_value": 22400000.0
+    "price": 250.0,
+    "change": 24.0,
+    "change_pct": 10.62,
+    "trading_value": 67050000.0
    }
   ],
   "details": {},
-  "file": "2026-12-15_1207_close_pm.json"
+  "file": "2026-12-16_1150_close_pm.json"
  },
  "news": [
   {
    "label": "アメリカの市場",
    "items": [
     {
-     "title": "米国株式市場・序盤＝反発、オラクルが8％高(ロイター)",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNamtJUnJjalJ0VzBjcE8zRmx1dFUzRzBqZGlNdTZnc25SNVNUS0RWcTN3Ul93cHVvekFYUUh0ckR0Z0tNMDdrNG1ETkZpanMyeG91QnVmZUdLYTZNYmpzU0ZXVFA1YXF1WGNnMktLT0xORDMtaXFNWV9FZ2FPeHRhc1VoMnVWbmM?oc=5",
+     "title": "欧州株市況－軟調 英独仏そろって下落 ＳＴマイクロエレクトロニクスが高い(トレーダーズ・ウェブ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEZxRlg1RkotV01Kd2p0U2lfbnktQWhIeW1jWjBySEluWWFlT3lrRHRVZk1TMWhJb3ByY0hTc0ZUMEJ4T1NJbjdHUkxqNmM0UVR1OUM1cHU3c0lScWhtSHBHRVRSSjFXVUdJQU43dElfRVpyMnpLQnFzbVIya0d5QURmeG1zb3M?oc=5",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-16T00:16+09:00"
+     "published": "2026-12-16T17:54+09:00"
     },
     {
-     "title": "S＆P 500の指数情報・推移",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CYUlyUG83cXdIaU84Q1g4dlhEbjJvNlJROFBNYWFKUzJYTmVTRXY1aVo5Sld6emQ1MzcwR29jUWg4Y2FqTlR1d2FZd2hhMU9uX0I0?oc=5",
+     "title": "アジア株市況－上海総合指数は続落 中国景気の先行き不安が重し(トレーダーズ・ウェブ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc3JoTkN3Q3RHSGxzcFdKSnNmRVJ0VWdNaUZzOHBxaTdQS3hRUFNfU1RGOXliTFl1UDhlX2xUX0VIbFhCRmtNVTJ3eFk3TjU4N0wzV0U2aVl1T3l5Z2dlNkxFUnVoUERJMjNmckthLXQyYWgtNzBqVGc3STBmeHJaMnI0OUJNQ1E?oc=5",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-15T23:13+09:00"
+     "published": "2026-12-16T17:54+09:00"
     },
     {
-     "title": "日経平均株価の指数情報・推移",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
+     "title": "AI不安と金利高を克服する年末相場の最有力テーマ株＜大山季之の米国株マーケット・ビュー＞(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeHRJQ3pnYURrbjM2WHhkN2pLbGZLN1B6eHdEbnBjX2tQbzFjb2lFNk9zQURsczZoQTJMLTN1TE5TZS1RY3BBbkV0VDV1Y3FhZHNXMU5uVm5xTFRhb2k4cXBBU3pOUlNGcVRFdjJjU2gwZnB0ZHdya1dLN1pzUGlZZkRpQ3JjMEk?oc=5",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-15T22:51+09:00"
+     "published": "2026-12-16T17:52+09:00"
     },
     {
-     "title": "マーケット",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQnFZU0V5X2ppVFh4LVBQaHJidWR0SWJiLXRfVU9TcVRTUU5rNEhEbmR5T2dZWmF6LWM3M0ZYZzhIUklDSnJPSFo1aUtyWTBZdFdGamI5RTBFSlh5RnpBdjhqSjVtUTVNSU1MRHRBaVRzZV80ZUlBa3lQVS1hdHhYRXFoeFM4SXVUd3UwdmFFaVdtWW4yaFZIamp6ODluYVRzVVR3Zmc5eDBhUWxVS2lGTHgxd0RRdHM?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-15T22:47+09:00"
+     "title": "16日の出来高ランキング （本土B株市場）(トレーダーズ・ウェブ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQV9fNnZXSjhxNE56XzItRk51SDdJZWtCZW9mSVVBNDE4NEpjQWxGd3hQVnd2eTNhc0R1RUJsbXdxZ3c5NTZrbWd0QmFFbVNUQlFaUGNINVVjZk5ES1hWMnZ1YTZrZjdaSnFVY0lMN1YzcFZWM3dKNUNsTVN2bUJrOUdTaGNUVUU?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-16T17:38+09:00"
     }
    ]
   },
@@ -242,28 +232,28 @@
    "label": "日本の市場・見通し",
    "items": [
     {
-     "title": "(株)メルカリ【4385】：株価・株式情報（夜間PTS含む）",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83WnMtSU1CNWF5U3NZNGk2Rk5CNGI4WEgxaURZamNmbF9iQl9wZmRCSkswTm02MkE5dlQ4NmRKRW11dlhHRC1fNFU1TE9jT1A0Ymc?oc=5",
-     "source": "Yahoo!ファイナンス",
-     "published": "2026-12-15T23:43+09:00"
+     "title": "日経平均テクニカル：続落、陽線で押し目買い需要確認 投稿日時： 2026/12/16 18:15[フィスコ]",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wUmRuMUJpLWZRcTMtM1VwWFlOTU1PRkw4RXhSRXJxRmtaS0NDQkNfLWlVVEhieENYcmhkM3NoaVhlaUtEOGxuQg?oc=5",
+     "source": "みんかぶ",
+     "published": "2026-12-16T18:15+09:00"
     },
     {
-     "title": "アライアンス･バーンスタイン･米国成長株投信Dコース毎月決算型(為替ヘッジなし)予想分配金提示型の基準価額・投資信託情報",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zckZSdHVvbExXV2xBc3Qtdk51MGlVVU9UNHZWeVRPMnRTNFJ6RTlfMjByUlZ6UEc4WGhvVURYd2RIRW5Oa0hXeXVMd0xETDdqamdPZw?oc=5",
-     "source": "Yahoo!ファイナンス",
-     "published": "2026-12-15T22:35+09:00"
-    },
-    {
-     "title": "アーサー・J・ギャラガー株の目標株価、トゥルーイスト証券が2027年利益率見通しを受け$280に引き上げ",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iMDlVMy12eGVEbW0yQUMtcnVHcVFkY1pmZ1NHTE5vWEpWWDlneDRwWjI4UG52aEpoa2JvcG5nRnRIQ2pxaE5XWjNlaFROdmpLajd4V1d2amJSUkoyTUNxSU15X0RBTHpaZzBLSzRMNUVyZ0Ix?oc=5",
+     "title": "Forviaがマージン見通しを引き下げ、株価が急落",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6NnJEaEthaC1Lb0VvRVdwWlhaSHlyZGhmLVZZRUJsUzcxZ1hOd1FORy15RG5hekhEQVZqY195VFpVYXRtdVhtMWxTM3NhQWlTRDJnWWU2VmNtZHp2dlA2anNhbHMwQXlGUUE5YUEwNWs?oc=5",
      "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-     "published": "2026-12-15T22:31+09:00"
+     "published": "2026-12-16T18:00+09:00"
     },
     {
-     "title": "トゥルーイスト、成長見通しを受けSOLSの目標株価を89ドルに引き上げ",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LM1docldnQUt5d3Y5Tlg5Zy1hMG1vV19BcV82TVE3ZjhqT0JPR2lfZTcwQ2x3ZnMwRHRqR2s5VTU5QjZleVBDdzNkaF9LUy1pMWx5d0VfMF9RNzZTc29JbUVsMGpBWHBOaWN2Smk0cHJPS2o0?oc=5",
-     "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-     "published": "2026-12-15T22:25+09:00"
+     "title": "欧米為替見通し:ドル・円は伸び悩みか、ドル選好も為替介入に警戒",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWFPdUNMSGd0Um52MTI0TXFETDl4R2xqeE5mQ1diRi1nTWpCMlNfNnJTcVhWeHRIYXlUTnB4dFlmMTU0N2t4Ti1NbmNlb29aMi1yQkd3Rlo2QWJMb2dyMmVCTDRnWklhcDdRbzl2aXZSMjRYZU52N1pqNWwwSFVtZ1hXcTZvdXfSAYwBQVVfeXFMUFl5bkcwcnp5aHo0eDdycjlTSlZTMGppSDZFOFI0S2g0X25lYW1aWnJ2RU5lVWRfT2ZnNXlnTE9kaVhSWjFQdW1FYXFUYWNzVWdyLWw1czhfYnd3X0FSRXRTWXZwZ3RDaXB3cURuaHBmcmY2MlZUX1RKTHdJLVJFdEtpMzhzWXA3NGl5Zkc?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-12-16T17:25+09:00"
+    },
+    {
+     "title": "緩めません勝つまでは ウィリアムズ総裁の意思 | 藤代 宏一 | 第一ライフ資産運用経済研究所",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5MFZIZHBsSWxySEJENjRNalRlUlNEWFk2RzVOQV9oSEk1YWQ2eThvZXF0SEpfdmxaX2NRd2RMUGwzVWNILTVzOHJjRTRkZk1adTFXRU1vSUd4TVU?oc=5",
+     "source": "第一ライフ資産運用経済研究所",
+     "published": "2026-12-16T17:18+09:00"
     }
    ]
   },
@@ -271,28 +261,28 @@
    "label": "会社の発表・決算",
    "items": [
     {
-     "title": "(NEXT FUNDS)日経平均高配当株50指数連動型ETF【1489】：株価・株式情報（夜間PTS含む）",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QSENxNlJuMUI2TzlkUldaZ3JEc1Y4Vk9Zb2RPb1FNZnJQaXR4OFc3SVhRYS1FWDBHTFlidkhfd3YzVl9RZklERWhvajJfaVViQ3c?oc=5",
-     "source": "Yahoo!ファイナンス",
-     "published": "2026-12-15T23:11+09:00"
+     "title": "★本日の【サプライズ決算】速報 (12月16日)",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xcC0tbGl0Q0hFSFpQTTBvaFRLQWEtQThXSWkwTThQX1VqSGx5QWxQck11bjBRNHFSN3lmWkRLRnJsQlo3dmlFemxfc0s2WFJYN1VvbFdmZHdwd09Ub3N2Sw?oc=5",
+     "source": "株探",
+     "published": "2026-12-16T17:05+09:00"
     },
     {
-     "title": "ＨｉＪｏＪｏ Ｐａｒｔｎｅｒｓ(株)【657A】：株価・株式情報（夜間PTS含む）",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JR2YzLTVMS1BoV3lTOFRHem5YMVM4YmtiOTVna25WWW9TRHNLNWNjdFFDak51Mk5jQTFBSzFsUEJDeE83Ry1RTFJ4ckp3d0gxNkE?oc=5",
+     "title": "本日の【サプライズ決算】速報 (12月16日)(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcDVZeEFMa1dKdWF0b3BCaHhwOU1uem1QTzloRlJFLXdTWGFCWC11Nk5qSmlSY1hvTEZURTFaejBXZV9rR0RQUTBxUlhrZDBMSllqSUVBQzBFdkt2X1BTOWxjY2FwRXhoMHNFblpQTUoxeXpSazFydGdjbjd2aUpwcWNYMlJ1ZEU?oc=5",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-15T23:09+09:00"
+     "published": "2026-12-16T17:05+09:00"
     },
     {
-     "title": "クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44LUVXTWV3RVAxeTNQUzUzbWNjUVdocDRmVXAxWGJsck9pWE9VeEZsWHpEU2lLcnkxakVZWVJLRWw1am5zOWMyZnFmMFlWT3BzU2c?oc=5",
+     "title": "第一交通産業(株)【9035】：株価・株式情報",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtZzRsdE52V21ObDdoZ2dLYTdrZ211TTFaUkVXWm5tU3RJck05dXNnZklDUmRBdV9BTVZTOTFDdS1YY2NsZTU3MVB2N0dQQUE5RGc?oc=5",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-15T23:01+09:00"
+     "published": "2026-12-16T16:19+09:00"
     },
     {
-     "title": "RBCキャピタル、好調な第2四半期決算後もOracleの目標株価を100ドルに維持",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qMWpQc2tjTUlaVlZfTVJjRUtENUNsbnZ3anRLaUF6VFF2QW5Wc1g3UXZac1p3Mlh6VVFxTU5HRVhqX1VGMS16MUVIeHlrRHZzRDg0dzZlMHQxdkxqUHZVVEFUQlR2bnpDZXYwX3VaZmFIZTdu?oc=5",
-     "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-     "published": "2026-12-15T22:57+09:00"
+     "title": "決算マイナス・インパクト銘柄 【東証スタンダード・グロース】引け後 … テラドローン、ビーエイブル、多摩川ＨＤ (12月15日発表分)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWG43SXRlQWFBcDhtanliYkRZX3lyd0Jpc0l2M3Q3dFVJc0MyRmZTSjRIYnM4azFMUnRNYktkdDlEY0wyS0plLTExU3R5QVZ6bGlkSVFDVmp3di11dzBLb1hpVmdaY1Z1MmpTR1pGTTU1RGRaQVZ3T3lwLTJ3NmdtR1dXNjFnbGc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-16T15:48+09:00"
     }
    ]
   }
