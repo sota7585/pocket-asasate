@@ -1,0 +1,300 @@
+{
+ "created_at": "2026-12-18T10:17+09:00",
+ "us_market": [
+  {
+   "label": "NYダウ",
+   "symbol": "^DJI",
+   "unit": "ドル",
+   "digits": 0,
+   "value": 48973.7890625,
+   "change": 1057.3671875,
+   "change_pct": 2.2066906211368753,
+   "date": "2026-12-17"
+  },
+  {
+   "label": "S&P500",
+   "symbol": "^GSPC",
+   "unit": "",
+   "digits": 0,
+   "value": 7196.60009765625,
+   "change": 222.52001953125,
+   "change_pct": 3.1906719888291635,
+   "date": "2026-12-17"
+  },
+  {
+   "label": "ナスダック",
+   "symbol": "^IXIC",
+   "unit": "",
+   "digits": 0,
+   "value": 24420.17578125,
+   "change": 971.67578125,
+   "change_pct": 4.143871809497401,
+   "date": "2026-12-17"
+  },
+  {
+   "label": "半導体株指数（SOX）",
+   "symbol": "^SOX",
+   "unit": "",
+   "digits": 0,
+   "value": 10180.0341796875,
+   "change": 810.1044921875,
+   "change_pct": 8.64579051503689,
+   "date": "2026-12-17"
+  }
+ ],
+ "others": [
+  {
+   "label": "ドル円",
+   "symbol": "USDJPY=X",
+   "unit": "円",
+   "digits": 2,
+   "value": 161.33700561523438,
+   "change": -0.8069915771484375,
+   "change_pct": -0.4977005569875903,
+   "date": "2026-12-18"
+  },
+  {
+   "label": "原油（WTI）",
+   "symbol": "CL=F",
+   "unit": "ドル",
+   "digits": 2,
+   "value": 80.41000366210938,
+   "change": 2.07000732421875,
+   "change_pct": 2.642337785274518,
+   "date": "2026-12-17"
+  },
+  {
+   "label": "金",
+   "symbol": "GC=F",
+   "unit": "ドル",
+   "digits": 1,
+   "value": 3715.39990234375,
+   "change": 76.599853515625,
+   "change_pct": 2.105085536103979,
+   "date": "2026-12-17"
+  },
+  {
+   "label": "米10年債利回り",
+   "symbol": "^TNX",
+   "unit": "%",
+   "digits": 2,
+   "value": 4.970999717712402,
+   "change": 0.07599973678588867,
+   "change_pct": 1.5525993275183447,
+   "date": "2026-12-17"
+  },
+  {
+   "label": "恐怖指数（VIX）",
+   "symbol": "^VIX",
+   "unit": "",
+   "digits": 2,
+   "value": 20.3799991607666,
+   "change": -3.3900012969970703,
+   "change_pct": -14.261679561263286,
+   "date": "2026-12-17"
+  }
+ ],
+ "outlook": {
+  "nikkei_close": 60767.26953125,
+  "futures": 60810.0,
+  "diff": 42.73046875,
+  "diff_pct": 0.07031823065215548
+ },
+ "previous_top": {
+  "taken_at": "2026-12-17T23:00+09:00",
+  "timing": "close_pm",
+  "rows": [
+   {
+    "code": "4586",
+    "name": "メドレックス",
+    "sector": "医薬品",
+    "market": "スタンダード",
+    "price": 161.0,
+    "change": 50.0,
+    "change_pct": 45.05,
+    "trading_value": 3497400000.0
+   },
+   {
+    "code": "4576",
+    "name": "デ・ウエスタン・セラピテクス研究所",
+    "sector": "医薬品",
+    "market": "グロース",
+    "price": 59.0,
+    "change": 15.0,
+    "change_pct": 34.09,
+    "trading_value": 1954990000.0
+   },
+   {
+    "code": "2667",
+    "name": "イメージ　ワン",
+    "sector": "卸売業",
+    "market": "スタンダード",
+    "price": 129.0,
+    "change": 30.0,
+    "change_pct": 30.3,
+    "trading_value": 2251620000.0
+   },
+   {
+    "code": "4847",
+    "name": "インテリジェント　ウェイブ",
+    "sector": "情報・通信業",
+    "market": "プライム",
+    "price": 2631.0,
+    "change": 500.0,
+    "change_pct": 23.46,
+    "trading_value": 20260000.0
+   },
+   {
+    "code": "9163",
+    "name": "ナレルグループ",
+    "sector": "サービス業",
+    "market": "グロース",
+    "price": 2896.0,
+    "change": 500.0,
+    "change_pct": 20.87,
+    "trading_value": 84270000.0
+   },
+   {
+    "code": "184A",
+    "name": "学びエイド",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 480.0,
+    "change": 80.0,
+    "change_pct": 20.0,
+    "trading_value": 2400000.0
+   },
+   {
+    "code": "206A",
+    "name": "ＰＲＩＳＭ　ＢｉｏＬａｂ",
+    "sector": "医薬品",
+    "market": "グロース",
+    "price": 68.0,
+    "change": 11.0,
+    "change_pct": 19.3,
+    "trading_value": 313500000.0
+   },
+   {
+    "code": "5597",
+    "name": "ブルーイノベーション",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 899.0,
+    "change": 137.0,
+    "change_pct": 17.98,
+    "trading_value": 607990000.0
+   },
+   {
+    "code": "4598",
+    "name": "Ｄｅｌｔａ－Ｆｌｙ　Ｐｈａｒｍａ",
+    "sector": "医薬品",
+    "market": "グロース",
+    "price": 119.0,
+    "change": 18.0,
+    "change_pct": 17.82,
+    "trading_value": 888680000.0
+   },
+   {
+    "code": "4422",
+    "name": "ＶＡＬＵＥＮＥＸ",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 540.0,
+    "change": 80.0,
+    "change_pct": 17.39,
+    "trading_value": 290840000.0
+   }
+  ],
+  "details": {},
+  "file": "2026-12-17_2300_close_pm.json"
+ },
+ "news": [
+  {
+   "label": "アメリカの市場",
+   "items": [
+    {
+     "title": "概況からBRICsを知ろう ブラジル株式市場は2日続伸、米ハイテク株高を受け買い優勢(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQnZzSklvc1Q3WHNIYV9wVmVwbXI2VDBfQmtnaUV1X2s2UU9LZWZSRFMxR0doZGhMdEg4VG9Zc3NsSTBCcUVOZDZPM1ozbmV4WDdVT05LdF9jTjYzN1lPZmQ4WURkRF82WlktZGJaUVczVDVKNE0xSUxnQXFYMDlwc3JaSVV6ZXM?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-18T10:04+09:00"
+    },
+    {
+     "title": "日経平均は402円高でスタート、ハーモニックや三菱重などが上昇／寄り付き概況(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmdNSHc5Sjh4d2xXdWNWZVNTRWRZUDhPNkdnZFNHMnVTdlRQdFJLYTZ4T1lvQzJ4ZkJtRi1VaE1nWlBsRUpZZTFjRlA0RjhmbTk3ZTJNcXV1Z0QyUGMtQnBINzVEQXBhQnp6b3hRVnBBWFVtTjNRRzM1MVBJUFlIaXJJLXZZWEk?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-18T09:39+09:00"
+    },
+    {
+     "title": "アドバンテスト－買い気配 米ハイテク株高を好感 エヌビディアは12％近く上昇(トレーダーズ・ウェブ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzlCZ19oQTdISnFKQzNxUDlfSWhJRmY3ZlRnaTZ4bzcyWmZMZ0ZnOXJHNjVhX0pFd0xJanZOUXB3Nldma2x4NjZFOWxfYlF5aVlxWFN1NE5DSm5EaWM5VnAxNXZVMEZDV251NkpEWVRUU3puRktZMzBXSlBYdHl4Tk5zTzFzc1E?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-18T09:02+09:00"
+    },
+    {
+     "title": "（朝）米国市場は3指数揃って上昇　半導体などAI関連株の割安感が意識され買いが優勢の展開",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04cTZtM2NZZGxzUW8xdDVpeUpFdEdaTkM5bnRKSHdvWGxibnlJQllVNDNXdklyVU8xa0pnSVcwd2JWLVZ4a2xXQ2Yta0cwRTVHOGszZtIBV0FVX3lxTFBxTFRkcTMwaFQxajFGT2JYWER5bzl1SE5zazAzeWpFbGFHOHBpZWU4RGtJUVFnbmhLbV9reFpLMjEzdFVTTnJXSGZfQ2ttQ1FBRzRwMWVyQQ?oc=5",
+     "source": "マネクリ",
+     "published": "2026-12-18T08:41+09:00"
+    }
+   ]
+  },
+  {
+   "label": "日本の市場・見通し",
+   "items": [
+    {
+     "title": "S&P500見通し（12/18〜12/25）｜AI株主導で3.2％急反発 年末株高の始まりか、対中不安の再燃か 2026年12月18日",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15Wkp2WmFSbWxvVi01cmowNVkzRVo5YjQ3MDc3Q3lubURZSlM2VHZiSG5qYmlYQVJ2MlBNZ0RVTWdoLVZBb3NsSndBMTJUQUkzdl8zbS1iVGU0MWVhY2Vyb0x0OA?oc=5",
+     "source": "外為どっとコム",
+     "published": "2026-12-18T10:09+09:00"
+    },
+    {
+     "title": "日経平均の上げ幅が1000円突破 投稿日時： 2026/12/18 09:39[株探]",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOZW00Nm81blhmc003VHZPTnJicHdxQ050dll5Q2FBNmxncXFQVzJ4U1RYVEJMaVdkaEUxak1UR1pIMTI2dTdfUg?oc=5",
+     "source": "みんかぶ",
+     "published": "2026-12-18T09:39+09:00"
+    },
+    {
+     "title": "日経平均の上げ幅が800円突破 投稿日時： 2026/12/18 09:18[株探]",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLdXlJbmE5YW9SSjdjNEZUV2otRnZCVml0ekpneG9UTzZxc3RqeWlBRGphTXhGeDN6OUZoMnFDNjRheUtrTldtYg?oc=5",
+     "source": "みんかぶ",
+     "published": "2026-12-18T09:18+09:00"
+    },
+    {
+     "title": "米マイクロン、12〜2月期の売上高2.8倍見通し 「27年分のHBMは完売」",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41QU95SFhnc2Fwc2NfbkZ2MmxpdEI1Ykl1U3lHN01UR0ZnUDREUnNMVlZKcGt0LVQ2TGFtNldVZG5HWDgta3ctNjNjWk5lOUNKTmtkcEF1ZHZ4M2dIcGlXdHlzZ2kyV1BQYzRUOA?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-12-18T09:07+09:00"
+    }
+   ]
+  },
+  {
+   "label": "会社の発表・決算",
+   "items": [
+    {
+     "title": "マイクロン決算レビュー：記録的な利益にもかかわらず株価が急落した理由",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR0JPTU5VVVIxb18wUGhlQWxFSnJTdmNrb1NzQXhRUDEyMnVUVTYyQlRSUVdnWXR3Sm1tekdwZW91enNFYlFIMGl5R2xGQnVEazRmYXNPak85dWlNdmJHOVJjNDBBTDc4NGYzSVpjZ1Y1U29aRDlMODh0S2NQSkJrZW1qNzYtRnJoM0pkMEdFRnZsenhhaDhYTHJDR2ZJWUFYZkZpblNrbkJDSGxhQWxyb0VDVm9mR3lBSkJwaWV3?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-18T09:48+09:00"
+    },
+    {
+     "title": "決算プラス・インパクト銘柄・寄付 … アスクル (12月17日発表分)(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRDd6N2lQNS15dHFmN3RVT0t4d1hnemFwTGwxM1RPOHZYdEd3R05uZWRjcks4ZF9NYTI2X0xJTDY5OHJLYWFQLVl0YldMclZqVWZTSkNEaEJxS0QySHdSV2JuMjdTaGxFaU10THRpVUg1cktfQmd5bmRoU2xJdUhYd0xHODBidVU?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-18T09:28+09:00"
+    },
+    {
+     "title": "クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44LUVXTWV3RVAxeTNQUzUzbWNjUVdocDRmVXAxWGJsck9pWE9VeEZsWHpEU2lLcnkxakVZWVJLRWw1am5zOWMyZnFmMFlWT3BzU2c?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-18T09:06+09:00"
+    },
+    {
+     "title": "マイクロンテクノロジー、Q1 2027決算が予想を上回るも株価は時間外で急落",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2Z0ZZb2lia2cxa214amVtRUhPeE9ad0d2NlFGYkp2clhwR0FPZ2Y4UVk1enJiZ3VqZFJkTEZsNnVrbVBOUUNNbFlyX3RtcmNOcVk4QlNQRlAxWGlxUXM1bDNZUjhyc1FZR2tVX2pCaw?oc=5",
+     "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+     "published": "2026-12-18T08:56+09:00"
+    }
+   ]
+  }
+ ]
+}
