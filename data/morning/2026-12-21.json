@@ -1,0 +1,300 @@
+{
+ "created_at": "2026-12-21T09:58+09:00",
+ "us_market": [
+  {
+   "label": "NYダウ",
+   "symbol": "^DJI",
+   "unit": "ドル",
+   "digits": 0,
+   "value": 49574.62890625,
+   "change": 600.83984375,
+   "change_pct": 1.2268600311550637,
+   "date": "2026-12-18"
+  },
+  {
+   "label": "S&P500",
+   "symbol": "^GSPC",
+   "unit": "",
+   "digits": 0,
+   "value": 7301.330078125,
+   "change": 104.72998046875,
+   "change_pct": 1.4552702532805384,
+   "date": "2026-12-18"
+  },
+  {
+   "label": "ナスダック",
+   "symbol": "^IXIC",
+   "unit": "",
+   "digits": 0,
+   "value": 24888.1796875,
+   "change": 468.0,
+   "change_pct": 1.916447814835509,
+   "date": "2026-12-18"
+  },
+  {
+   "label": "半導体株指数（SOX）",
+   "symbol": "^SOX",
+   "unit": "",
+   "digits": 0,
+   "value": 10194.41015625,
+   "change": 14.3798828125,
+   "change_pct": 0.14125579616419692,
+   "date": "2026-12-18"
+  }
+ ],
+ "others": [
+  {
+   "label": "ドル円",
+   "symbol": "USDJPY=X",
+   "unit": "円",
+   "digits": 2,
+   "value": 161.6510009765625,
+   "change": 0.154998779296875,
+   "change_pct": 0.09597685217466179,
+   "date": "2026-12-21"
+  },
+  {
+   "label": "原油（WTI）",
+   "symbol": "CL=F",
+   "unit": "ドル",
+   "digits": 2,
+   "value": 80.8499984741211,
+   "change": -0.40000152587890625,
+   "change_pct": -0.4923095703124991,
+   "date": "2026-12-20"
+  },
+  {
+   "label": "金",
+   "symbol": "GC=F",
+   "unit": "ドル",
+   "digits": 1,
+   "value": 3700.89990234375,
+   "change": 23.0,
+   "change_pct": 0.6253568778569418,
+   "date": "2026-12-20"
+  },
+  {
+   "label": "米10年債利回り",
+   "symbol": "^TNX",
+   "unit": "%",
+   "digits": 2,
+   "value": 4.979000091552734,
+   "change": 0.007999897003173828,
+   "change_pct": 0.16093133554782035,
+   "date": "2026-12-18"
+  },
+  {
+   "label": "恐怖指数（VIX）",
+   "symbol": "^VIX",
+   "unit": "",
+   "digits": 2,
+   "value": 17.389999389648438,
+   "change": -2.989999771118164,
+   "change_pct": -14.671245801001763,
+   "date": "2026-12-18"
+  }
+ ],
+ "outlook": {
+  "nikkei_close": 61001.73828125,
+  "futures": 61145.0,
+  "diff": 143.26171875,
+  "diff_pct": 0.23484858429687616
+ },
+ "previous_top": {
+  "taken_at": "2026-12-18T22:38+09:00",
+  "timing": "close_pm",
+  "rows": [
+   {
+    "code": "4847",
+    "name": "インテリジェント　ウェイブ",
+    "sector": "情報・通信業",
+    "market": "プライム",
+    "price": 3610.0,
+    "change": 979.0,
+    "change_pct": 37.21,
+    "trading_value": 4776750000.0
+   },
+   {
+    "code": "2459",
+    "name": "アウンコンサルティング",
+    "sector": "サービス業",
+    "market": "スタンダード",
+    "price": 118.0,
+    "change": 30.0,
+    "change_pct": 34.09,
+    "trading_value": 647090000.0
+   },
+   {
+    "code": "7771",
+    "name": "日本精密",
+    "sector": "精密機器",
+    "market": "スタンダード",
+    "price": 229.0,
+    "change": 50.0,
+    "change_pct": 27.93,
+    "trading_value": 906310000.0
+   },
+   {
+    "code": "3726",
+    "name": "フォーシーズＨＤ",
+    "sector": "小売業",
+    "market": "スタンダード",
+    "price": 372.0,
+    "change": 80.0,
+    "change_pct": 27.4,
+    "trading_value": 276690000.0
+   },
+   {
+    "code": "5035",
+    "name": "ＨＯＵＳＥＩ",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 271.0,
+    "change": 58.0,
+    "change_pct": 27.23,
+    "trading_value": 300300000.0
+   },
+   {
+    "code": "184A",
+    "name": "学びエイド",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 605.0,
+    "change": 125.0,
+    "change_pct": 26.04,
+    "trading_value": 468450000.0
+   },
+   {
+    "code": "7363",
+    "name": "ベビーカレンダー",
+    "sector": "サービス業",
+    "market": "グロース",
+    "price": 1457.0,
+    "change": 300.0,
+    "change_pct": 25.93,
+    "trading_value": 291840000.0
+   },
+   {
+    "code": "2667",
+    "name": "イメージ　ワン",
+    "sector": "卸売業",
+    "market": "スタンダード",
+    "price": 160.0,
+    "change": 31.0,
+    "change_pct": 24.03,
+    "trading_value": 3590980000.0
+   },
+   {
+    "code": "6721",
+    "name": "ウインテスト",
+    "sector": "電気機器",
+    "market": "スタンダード",
+    "price": 166.0,
+    "change": 32.0,
+    "change_pct": 23.88,
+    "trading_value": 5733960000.0
+   },
+   {
+    "code": "6159",
+    "name": "ミクロン精密",
+    "sector": "機械",
+    "market": "スタンダード",
+    "price": 3155.0,
+    "change": 470.0,
+    "change_pct": 17.5,
+    "trading_value": 47960000.0
+   }
+  ],
+  "details": {},
+  "file": "2026-12-18_2238_close_pm.json"
+ },
+ "news": [
+  {
+   "label": "アメリカの市場",
+   "items": [
+    {
+     "title": "新興国ｅｙｅ＞前週のインド株、利益確定売りや海外株安で上値重く３週ぶり反落＝ＢＲＩＣｓ市況(ウエルスアドバイザー)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSlNKdG5VcFNSMWREdUI4bzZ3eWREMy1Lc2stWDJiOU45dVBHX1VLOE02dncwQ2t2eER1MGlQbGlaMUtzQlZONXFFa1o0T2JHUnRtb1hBZE1oNEJ1Q3dXMms3TmpCOVE5dWxUWmZBUkpaN1dBWnZCaHg3U3Z3bFl3cGlEY0RsMzQ?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-21T09:35+09:00"
+    },
+    {
+     "title": "ＩＰＯ＝コスモルートの初値は７３０円、公開価格を１０．６％上回る(ウエルスアドバイザー)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWGNGMzZ1UEU4T1RnTUN4R2ZtNUxfVHRvX0ZxdVRoVm04RHBZQzcxRDJmWXFJX0twV0tmSWkyWkJvNEdRNDR3eG1WOWZDY3V2NjAtNjhNOVRNNFRSRlphU1JlOV9CWDFBd3ZBbDR1TVN6NU5UbzJWRWdMZzlBa2ZCeDR2VWgxMGc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-21T09:20+09:00"
+    },
+    {
+     "title": "キオクシアは売り買い交錯、決算発表後の米マイクロン大幅安でやや警戒ムード",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHVWV6QXlXS3JzZXA1ZzBLNVFHNWhhdnFDZmFmSTRmZEpHRlk1NDJTdWxQV3U2bTJTeWFxWEVmVXI2MWJqa1Q3RA?oc=5",
+     "source": "みんかぶ",
+     "published": "2026-12-21T09:17+09:00"
+    },
+    {
+     "title": "新興国ｅｙｅ＞前週の中国株、景気指標悪化やハイテク株下落を受け４週ぶり反落＝ＢＲＩＣｓ市況(ウエルスアドバイザー)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2lYQk5mYlV3MllaU0ZyNEkxcVUzTzVFc1AxNnpibzdfQ2cxOE95MVRTRk82bWNTLXJGUVVtN29qQXZzYnM4X1Q0WWF2U2NpUkF4T1RqYkNzTWI4UEtRUk1EU3VZUUpsOXpNejJ5X0ZQazRjZmtyQTljYlBScF9hYzZMQ2RMbEU?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-21T09:17+09:00"
+    }
+   ]
+  },
+  {
+   "label": "日本の市場・見通し",
+   "items": [
+    {
+     "title": "アドベンチャーが急騰、２７年６月期の年間配当予想を増額(ウエルスアドバイザー)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQekVMT1dFWWJ1Z01OS2JwcnhtUG55ZEhhNjBFcUM1Zkw0bEc2anRxRUNTQVFqSElxZFM4RHRXaDdsNWdtUTF2akpfbUJ1U2I0OXNTdlhweUEyWFNwcU5GN3ZLRUtycTRSdnVveTJrNU5rTjhsYi1oNWtXaU1BYmRpcUZOclkxWVU?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-21T09:34+09:00"
+    },
+    {
+     "title": "日経平均の上げ幅が900円突破 投稿日時： 2026/12/21 09:05[株探]",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QZVMxMFlyQks0cUpjMTMzN3ExYzB6dlczbW9LZHJKV3JPdVZPbzAxRnFzT3YwYWprSjNzTDRUTm9HZG52cEVYdg?oc=5",
+     "source": "みんかぶ",
+     "published": "2026-12-21T09:05+09:00"
+    },
+    {
+     "title": "「リバウンド継続、下落シナリオは完全に後退」～黒岩の眼（朝刊） 投稿日時： 2026/12/21 08:39[黒岩泰]",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBQdVVRSDV0WXhUU0pTRGpaZ1ZKNlZoQ1lWQkxEenBGazV6aXhFYk1sMjZlNGdCRnoyTndNOHdkMG44UGFkSkE?oc=5",
+     "source": "みんかぶ",
+     "published": "2026-12-21T08:39+09:00"
+    },
+    {
+     "title": "日経平均、「27年後半回復も最高値更新は28年」 SMBC日興・吉野豊氏",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1aEdTLUxqMzRWNGRJWkFuUi10NHNpX3ZaXzdud19ETjVTbnNvRjVGMEpkYjJQZ0pueC1UTHV3aEdJUHFpdzhFak9VSGY4dFdGVEtxcE1keWhkMzROMUViR2FtZkt2T3Z1TDFIMQ?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-12-21T08:20+09:00"
+    }
+   ]
+  },
+  {
+   "label": "会社の発表・決算",
+   "items": [
+    {
+     "title": "決算プラス・インパクト銘柄・寄付 … コーセル (12月18日発表分)(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnVuZWtMSEZRd0tFRTZJREhJMTVxZHZGTUxnd2R5NFBLQ1hOeC1uUGV4akZHamZLaUgyOXR0T1FweXc3MC1MUUtiSDdLU1FvSlItV21JVEJfR0cxS1AzZWNYOG1uUU03QlNudDVQTVdaMzBQZDd6Yk9LVzRfeUxSREhCczAzeU0?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-21T09:28+09:00"
+    },
+    {
+     "title": "決算マイナス・インパクト銘柄・寄付 … ＣＡＩＣＡＤ (12月18日発表分)(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaGwtWlFyeERydUxOQkhIeWlXUjBxa3Z3Skp4N2k2Y3hobzZJdFZkVkJFSlY3bW5wdzg5aFNRR1MzbWN2UmxYcVlXQlczd0haVlRDREVQRTEwMWZjcFdvcFdqVDNuR1NybVYybUNadWxDS1U3WkRtUC1MNGxaNmRValYzU2RDeWc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-21T09:28+09:00"
+    },
+    {
+     "title": "今年いちばん悔しかった株は、取引履歴に載っていない。年末に読みたい日本株の本10冊",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xcDJQRklvMTJ6QWZEY2ZiNmZra3Z4YVJiWGdzLWJFN1djV2hNb09XclhGU1pMY3pSbklMeGYtS3gyb1pCbkhWZDdFS1loMjFQN3V2VHBvWmtacVU?oc=5",
+     "source": "note",
+     "published": "2026-12-21T09:00+09:00"
+    },
+    {
+     "title": "トグルホールディングス(株)【652A】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94SWtpbFB1aGdTWDBDbWxCb2cxS1ZTMVZkNElBZE53VzJvZy1PQTNtNlY1dlN0ekNrMWZ1eTJBZU9vYi1IWWhyQUhFYi1YQkVLenc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-21T08:26+09:00"
+    }
+   ]
+  }
+ ]
+}
