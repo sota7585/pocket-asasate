@@ -1,0 +1,300 @@
+{
+ "created_at": "2026-12-25T11:13+09:00",
+ "us_market": [
+  {
+   "label": "NYダウ",
+   "symbol": "^DJI",
+   "unit": "ドル",
+   "digits": 0,
+   "value": 50539.1484375,
+   "change": 432.6875,
+   "change_pct": 0.8635363422288211,
+   "date": "2026-12-24"
+  },
+  {
+   "label": "S&P500",
+   "symbol": "^GSPC",
+   "unit": "",
+   "digits": 0,
+   "value": 7430.93017578125,
+   "change": 52.490234375,
+   "change_pct": 0.7114001711992834,
+   "date": "2026-12-24"
+  },
+  {
+   "label": "ナスダック",
+   "symbol": "^IXIC",
+   "unit": "",
+   "digits": 0,
+   "value": 25187.150390625,
+   "change": 158.189453125,
+   "change_pct": 0.6320256502857502,
+   "date": "2026-12-24"
+  },
+  {
+   "label": "半導体株指数（SOX）",
+   "symbol": "^SOX",
+   "unit": "",
+   "digits": 0,
+   "value": 9743.2529296875,
+   "change": -88.0166015625,
+   "change_pct": -0.8952719817387544,
+   "date": "2026-12-24"
+  }
+ ],
+ "others": [
+  {
+   "label": "ドル円",
+   "symbol": "USDJPY=X",
+   "unit": "円",
+   "digits": 2,
+   "value": 161.91000366210938,
+   "change": 0.1009979248046875,
+   "change_pct": 0.06241798739474724,
+   "date": "2026-12-25"
+  },
+  {
+   "label": "原油（WTI）",
+   "symbol": "CL=F",
+   "unit": "ドル",
+   "digits": 2,
+   "value": 80.93000030517578,
+   "change": -0.3600006103515625,
+   "change_pct": -0.4428596460783085,
+   "date": "2026-12-24"
+  },
+  {
+   "label": "金",
+   "symbol": "GC=F",
+   "unit": "ドル",
+   "digits": 1,
+   "value": 3646.699951171875,
+   "change": 28.099853515625,
+   "change_pct": 0.7765393455282599,
+   "date": "2026-12-24"
+  },
+  {
+   "label": "米10年債利回り",
+   "symbol": "^TNX",
+   "unit": "%",
+   "digits": 2,
+   "value": 5.0279998779296875,
+   "change": 0.0,
+   "change_pct": 0.0,
+   "date": "2026-12-24"
+  },
+  {
+   "label": "恐怖指数（VIX）",
+   "symbol": "^VIX",
+   "unit": "",
+   "digits": 2,
+   "value": 14.819999694824219,
+   "change": -0.8600006103515625,
+   "change_pct": -5.484697663352001,
+   "date": "2026-12-24"
+  }
+ ],
+ "outlook": {
+  "nikkei_close": 60463.48828125,
+  "futures": 60955.0,
+  "diff": 491.51171875,
+  "diff_pct": 0.8129066527946538
+ },
+ "previous_top": {
+  "taken_at": "2026-12-24T23:38+09:00",
+  "timing": "close_pm",
+  "rows": [
+   {
+    "code": "3624",
+    "name": "アクセルマーク",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 205.0,
+    "change": 50.0,
+    "change_pct": 32.26,
+    "trading_value": 1547140000.0
+   },
+   {
+    "code": "9366",
+    "name": "サンリツ",
+    "sector": "倉庫・運輸関連業",
+    "market": "スタンダード",
+    "price": 1945.0,
+    "change": 400.0,
+    "change_pct": 25.89,
+    "trading_value": 6420000.0
+   },
+   {
+    "code": "2721",
+    "name": "ジェイホールディングス",
+    "sector": "サービス業",
+    "market": "スタンダード",
+    "price": 101.0,
+    "change": 17.0,
+    "change_pct": 20.24,
+    "trading_value": 261850000.0
+   },
+   {
+    "code": "6433",
+    "name": "ヒーハイスト",
+    "sector": "機械",
+    "market": "スタンダード",
+    "price": 1057.0,
+    "change": 150.0,
+    "change_pct": 16.54,
+    "trading_value": 1798060000.0
+   },
+   {
+    "code": "7885",
+    "name": "タカノ",
+    "sector": "その他製品",
+    "market": "スタンダード",
+    "price": 1073.0,
+    "change": 150.0,
+    "change_pct": 16.25,
+    "trading_value": 398300000.0
+   },
+   {
+    "code": "6522",
+    "name": "アスタリスク",
+    "sector": "電気機器",
+    "market": "グロース",
+    "price": 1269.0,
+    "change": 166.0,
+    "change_pct": 15.05,
+    "trading_value": 4174120000.0
+   },
+   {
+    "code": "341A",
+    "name": "トヨコー",
+    "sector": "建設業",
+    "market": "グロース",
+    "price": 1096.0,
+    "change": 135.0,
+    "change_pct": 14.05,
+    "trading_value": 504600000.0
+   },
+   {
+    "code": "4255",
+    "name": "ＴＨＥＣＯＯ",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 5860.0,
+    "change": 710.0,
+    "change_pct": 13.79,
+    "trading_value": 351010000.0
+   },
+   {
+    "code": "7201",
+    "name": "日産自動車",
+    "sector": "輸送用機器",
+    "market": "プライム",
+    "price": 288.20001220703125,
+    "change": 32.600006103515625,
+    "change_pct": 12.75,
+    "trading_value": 72085940000.0
+   },
+   {
+    "code": "3375",
+    "name": "ＺＯＡ",
+    "sector": "小売業",
+    "market": "スタンダード",
+    "price": 1746.0,
+    "change": 192.0,
+    "change_pct": 12.36,
+    "trading_value": 1920000.0
+   }
+  ],
+  "details": {},
+  "file": "2026-12-24_2338_close_pm.json"
+ },
+ "news": [
+  {
+   "label": "アメリカの市場",
+   "items": [
+    {
+     "title": "アンソロピック、コインベース・グローバル 海外市場ビュー&米国株ピックアップ（12月25日）",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13N3MzQUxRMjI2dlZ1VFYzZ1FmY2o1UDRlS05RcmUxMXdzVE95WVdOb1p4X3UtR0gzb1A5cnI0M1JyS05qQl9vcFVsQWNfcHhaZ1ZIWE81R0E5MzhJbDhPUlVmNWpDTFdTa1ZlMGIyMWp6cEF3NHBSdlZJZXFRZw?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-12-25T10:16+09:00"
+    },
+    {
+     "title": "日経平均は122円安でスタート、KOKUSAIや三井金属などが下落／寄り付き概況(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFpod3k2R0MzRjdTTDdRSnNEMUZLTDRvY3hyQmd3cnppcF9nNW1MYjRsalprZXVTUENXbzRwSDRQQWZ2NWZCWUJrQW1WY3pKQjBmMEI3REkwU3djUjZ6ajhYZUxxejB2TTBwSVVKbkVJZjhtRkdwQ000QVRUaHR4Z18weEtVREU?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-25T09:45+09:00"
+    },
+    {
+     "title": "NYダウの指数情報・推移",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RX1F0c3NoRW1WOGhKVzFzd0tzWTlBS0NtMVZFbUUyZm14Z1Y5VWhzMjctd201Y2RMTFhBSGx0Rmdqc0ZFY1R2VzZUUG9PVjdUaXc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-25T09:32+09:00"
+    },
+    {
+     "title": "香港市場：25日の主な予定(トレーダーズ・ウェブ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRHVXdTFTMnZXYzI0dUstVXZ0eXlUUTRHdlFrMlBHdkhVZTU2VDB5MXdhUnRDX0c5SnlvS1hjd2pUUGppUkk3S2pGU25EcmdjQy1Jc2pxeXcwNmdaTlRtN3Eyc2ZTMWxKVW1tUG5nTG9ja1pGb0xmMmotWXgtT1BJSm9DNlVfLU0?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-25T09:07+09:00"
+    }
+   ]
+  },
+  {
+   "label": "日本の市場・見通し",
+   "items": [
+    {
+     "title": "(株)トライアルホールディングス【141A】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwalhfb196Z3VhWVNQQWV6V3NBYndFNFd6YWxSWmI1LUx1SnlDdjBSOTVVS1g0emUtTWNnVVdGX3FDQW4wTDE0SUlwN2lFcTR2Z1E?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-25T10:00+09:00"
+    },
+    {
+     "title": "(株)三井ハイテック【6966】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KdWdGeHdmeU1Hei1DbmNVYnNVLUs5Zy1icTVyMWN4ZFp1TE1FUC1FOXlSSnVxYnh1bHE1bkFkUFdmUjB5dzZZaGlXQTNEeFdTWGc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-25T09:56+09:00"
+    },
+    {
+     "title": "鈴木一之の市場交差点 ― 経済と社会、変化が交わる地点から考える 「2027年の相場見通し」",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCNHUyLXdNOUZxOGpDMkZnUXBOcktORlJzT1lwcDctWmVEWWU3M3pYTWtYMVFTVGNxQkRhamJpTVBQUWtvb1J2TWE1ODNvMEpOaW9qdw?oc=5",
+     "source": "三菱UFJ eスマート証券",
+     "published": "2026-12-25T09:41+09:00"
+    },
+    {
+     "title": "日経平均の下げ幅が300円を超える 投稿日時： 2026/12/25 09:34[株探]",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5yWExjUEw2SzRkTmM5bFdkVUlOcWlOWmZlYkxZSmlzWEdyb1dRY3EwZk9JYzFHWnRvNU5vcU04UGlVUmRtV2c?oc=5",
+     "source": "みんかぶ",
+     "published": "2026-12-25T09:34+09:00"
+    }
+   ]
+  },
+  {
+   "label": "会社の発表・決算",
+   "items": [
+    {
+     "title": "ＨｉＪｏＪｏ Ｐａｒｔｎｅｒｓ(株)【657A】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JR2YzLTVMS1BoV3lTOFRHem5YMVM4YmtiOTVna25WWW9TRHNLNWNjdFFDak51Mk5jQTFBSzFsUEJDeE83Ry1RTFJ4ckp3d0gxNkE?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-25T10:20+09:00"
+    },
+    {
+     "title": "ロードスターキャピタル(株)【3482】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxdXNfTmVFcy1mQWNlUGZpSl9uLXV2eHpJaldPZ0EtcGQxZWxlcDZSOF9uUDM5QjNKNm0wX3lkYWtGb1FVWFZsY3hiUUVUWkFSTXc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-25T10:00+09:00"
+    },
+    {
+     "title": "(株)環境フレンドリーホールディングス【3777】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3alVaaWN2OHY4NkY5Yjh4Tko2VHF4b3JyaHo2MHlDNHJwak5idzFmSWJPekhZTjlZSF9kQnZReG55YWpScGNzWDIyVVJ6c3JnX1E?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-25T09:56+09:00"
+    },
+    {
+     "title": "(株)松屋フーズホールディングス【9887】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTDYxb1NvTlNOaF8xWU1zS3pQNE5WNTRSS1ZqeVVDSHc0U1FrdjZnYm03SkRybkNWVmZTR0owbllzbkZITmVxUFFpM25HejF3S3c?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-25T09:32+09:00"
+    }
+   ]
+  }
+ ]
+}
