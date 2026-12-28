@@ -1,0 +1,290 @@
+{
+ "created_at": "2026-12-28T10:58+09:00",
+ "us_market": [
+  {
+   "label": "NYダウ",
+   "symbol": "^DJI",
+   "unit": "ドル",
+   "digits": 0,
+   "value": 50539.1484375,
+   "change": 432.6875,
+   "change_pct": 0.8635363422288211,
+   "date": "2026-12-24"
+  },
+  {
+   "label": "S&P500",
+   "symbol": "^GSPC",
+   "unit": "",
+   "digits": 0,
+   "value": 7430.93017578125,
+   "change": 52.490234375,
+   "change_pct": 0.7114001711992834,
+   "date": "2026-12-24"
+  },
+  {
+   "label": "ナスダック",
+   "symbol": "^IXIC",
+   "unit": "",
+   "digits": 0,
+   "value": 25187.150390625,
+   "change": 158.189453125,
+   "change_pct": 0.6320256502857502,
+   "date": "2026-12-24"
+  },
+  {
+   "label": "半導体株指数（SOX）",
+   "symbol": "^SOX",
+   "unit": "",
+   "digits": 0,
+   "value": 9743.25,
+   "change": -88.01953125,
+   "change_pct": -0.8953017814252617,
+   "date": "2026-12-24"
+  }
+ ],
+ "others": [
+  {
+   "label": "ドル円",
+   "symbol": "USDJPY=X",
+   "unit": "円",
+   "digits": 2,
+   "value": 162.2100067138672,
+   "change": 0.4010009765625,
+   "change_pct": 0.24782364537454526,
+   "date": "2026-12-28"
+  },
+  {
+   "label": "原油（WTI）",
+   "symbol": "CL=F",
+   "unit": "ドル",
+   "digits": 2,
+   "value": 80.63999938964844,
+   "change": -0.29000091552734375,
+   "change_pct": -0.3583354929368454,
+   "date": "2026-12-27"
+  },
+  {
+   "label": "米10年債利回り",
+   "symbol": "^TNX",
+   "unit": "%",
+   "digits": 2,
+   "value": 5.0279998779296875,
+   "change": 0.0,
+   "change_pct": 0.0,
+   "date": "2026-12-24"
+  },
+  {
+   "label": "恐怖指数（VIX）",
+   "symbol": "^VIX",
+   "unit": "",
+   "digits": 2,
+   "value": 14.819999694824219,
+   "change": -0.8600006103515625,
+   "change_pct": -5.484697663352001,
+   "date": "2026-12-24"
+  }
+ ],
+ "outlook": {
+  "nikkei_close": 59959.26171875,
+  "futures": 60030.0,
+  "diff": 70.73828125,
+  "diff_pct": 0.11797723858211207
+ },
+ "previous_top": {
+  "taken_at": "2026-12-25T23:34+09:00",
+  "timing": "close_pm",
+  "rows": [
+   {
+    "code": "9366",
+    "name": "サンリツ",
+    "sector": "倉庫・運輸関連業",
+    "market": "スタンダード",
+    "price": 3320.0,
+    "change": 1375.0,
+    "change_pct": 70.69,
+    "trading_value": 7647620000.0
+   },
+   {
+    "code": "3727",
+    "name": "アプリックス",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 161.0,
+    "change": 31.0,
+    "change_pct": 23.85,
+    "trading_value": 251850000.0
+   },
+   {
+    "code": "5026",
+    "name": "トリプルアイズ",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 414.0,
+    "change": 78.0,
+    "change_pct": 23.21,
+    "trading_value": 590320000.0
+   },
+   {
+    "code": "8105",
+    "name": "Ｂｉｔｃｏｉｎ　Ｊａｐａｎ",
+    "sector": "卸売業",
+    "market": "スタンダード",
+    "price": 71.0,
+    "change": 13.0,
+    "change_pct": 22.41,
+    "trading_value": 749770000.0
+   },
+   {
+    "code": "5724",
+    "name": "アサカ理研",
+    "sector": "非鉄金属",
+    "market": "スタンダード",
+    "price": 2389.0,
+    "change": 400.0,
+    "change_pct": 20.11,
+    "trading_value": 1137400000.0
+   },
+   {
+    "code": "9565",
+    "name": "ＧＬＯＥ",
+    "sector": "サービス業",
+    "market": "グロース",
+    "price": 618.0,
+    "change": 100.0,
+    "change_pct": 19.31,
+    "trading_value": 28800000.0
+   },
+   {
+    "code": "3858",
+    "name": "ユビキタスＡＩ",
+    "sector": "情報・通信業",
+    "market": "スタンダード",
+    "price": 980.0,
+    "change": 150.0,
+    "change_pct": 18.07,
+    "trading_value": 14828480000.0
+   },
+   {
+    "code": "4498",
+    "name": "サイバートラスト",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 3400.0,
+    "change": 500.0,
+    "change_pct": 17.24,
+    "trading_value": 39316920000.0
+   },
+   {
+    "code": "4967",
+    "name": "小林製薬",
+    "sector": "化学",
+    "market": "プライム",
+    "price": 6934.0,
+    "change": 1000.0,
+    "change_pct": 16.85,
+    "trading_value": 1371550000.0
+   },
+   {
+    "code": "7068",
+    "name": "フィードフォースグループ",
+    "sector": "サービス業",
+    "market": "グロース",
+    "price": 575.0,
+    "change": 80.0,
+    "change_pct": 16.16,
+    "trading_value": 130240000.0
+   }
+  ],
+  "details": {},
+  "file": "2026-12-25_2334_close_pm.json"
+ },
+ "news": [
+  {
+   "label": "アメリカの市場",
+   "items": [
+    {
+     "title": "高島屋株の上値重い 3〜11月営業益は市場予想下回る",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVRHdiZnZCbXZidV80eHZzQzI5RE1zOXlEbENlQ2RmcEFyVVZIejRNdU9hVGFWX3hKdHMzSEk4aFVtREFtTnF6UEU3NVRCUHM1dUtTVE9udGoyN2kxUThkY2pwMVJxb1NTb0FXWg?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-12-28T10:39+09:00"
+    },
+    {
+     "title": "ハンセン指数先物は0.39％安でスタート／先物ＯＰ市場ウォッチ(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOXzY2cF9QR1BUdTg1c01pVE1XYzJwV2NjQmxNRVpOR3VOaFg1Sy1oVHdYX18zSkx3MFRwamtnZUgwVTJhZ3NVeV9hQVRyOWNyanBUUUE1MU5ILXE1OXFpWThsRVpLLUlMLTA5Y19oZFpwNWtKenJRY24xR2RHamlEc09CODdTc0U?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-28T10:32+09:00"
+    },
+    {
+     "title": "マルマエが堅調、２７年８月期第１四半期は営業利益２．６倍、半導体関連が好調(ウエルスアドバイザー)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeXZKT29HTVRTTkZJR01XV1JPcXJJNTVLQVpwR3Z1RUI1RjloZFU0bElGbEtNSG1KVVlmNUhoMzdudTNVd3gybW9RUGcwMVYwMkRhZ2o5NUc0OU5CdW9HNk8zMHVHNW5CUlZDWEZIVGdZYi1TTDJtUmJra2daUTVzNlhoSlFkUDQ?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-28T10:27+09:00"
+    },
+    {
+     "title": "NYダウの指数情報・推移",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RX1F0c3NoRW1WOGhKVzFzd0tzWTlBS0NtMVZFbUUyZm14Z1Y5VWhzMjctd201Y2RMTFhBSGx0Rmdqc0ZFY1R2VzZUUG9PVjdUaXc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-28T10:14+09:00"
+    }
+   ]
+  },
+  {
+   "label": "日本の市場・見通し",
+   "items": [
+    {
+     "title": "どうなる2027年の日本株 強気派と弱気派が相場を徹底討論",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BUDI2MFdBRk5raHZ6czgwemxxNHJpR05teVpweWtweFpMcWVmR2NpS3BHb0NPQkRKSEotTFRUVzZWSVhraDFfYUdHQVA0dkNLODM4c2RjRDA1UQ?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-12-28T10:18+09:00"
+    },
+    {
+     "title": "［動画］【マーケット Q＆A 第17回】 Jリートの売り時は？/損出しはいつするべき？/業界知識の勉強法は？/日経平均かTOPIXか？",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rUTIySy1ubUxlbFNSZThyclhybzNoa2p6OF9BM2IwZkhqZVZ0cnVJQ1JzZmpNbGlkZmNOdlBOVGFFd1NhMElLNXdweEVuOUVfaW1WaWRPTkJBUQ?oc=5",
+     "source": "トウシル",
+     "published": "2026-12-28T09:59+09:00"
+    },
+    {
+     "title": "三協立山が年初来高値、２７年５月期の営業利益予想を上方修正(ウエルスアドバイザー)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX1FVaWtibUdxRUVyWjdyaWdFMzBVVThORlpESHNDMEZIUy03RUtUQ3hBYVdoRmwwN1FVTzdJVUJETUhVOHBaY0RsejJPVFFiMGo4N293TkhPanRlUldSZnJpVTVRdjViV0lRenVNMkMxMld6MHFaN2J6TnpiZUMtUGRPSXFYRWs?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-28T09:35+09:00"
+    },
+    {
+     "title": "WCM 世界成長株厳選ファンド(予想分配金提示型)【6831221A】：基準価格・投資信託情報",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VWFBOSC1uZ1dCcHpsd1B2VVEtUXFMMDZHbms0ZEQtSzhOend1LWxLZ1VZU0VOQ2FNRFZFdWpTVzFlU1dMcExuWEZFbi1VUXZ5Z3hwTA?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-28T09:04+09:00"
+    }
+   ]
+  },
+  {
+   "label": "会社の発表・決算",
+   "items": [
+    {
+     "title": "【どう見るこの相場】２０２７年は「未辛抱」、小出しのスキ間投資から本格トレンドを待つ",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RSWhmWk5ucm84d2hqVWZkNU9HaWNmclAwdm16VGFGWXVGaDFKRnJJOTMyVEpnbDFrWmRqUTdKeVRtbHBUVzVnME9sNk90UkhGdXdPcA?oc=5",
+     "source": "kabu-ir.com",
+     "published": "2026-12-28T10:03+09:00"
+    },
+    {
+     "title": "決算プラス・インパクト銘柄・寄付 … 宝＆ＣＯ、オークワ (12月25日発表分) (2026年12月28日掲載)",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xeTFLUmhOb3FUMF90eFdDM3doZE8tLTdxZmhsVk01QVY4eVY4ZU0wcnRtVjRLMjZ4bXNfaXhHc3pFcU5oSm5uVGZRT3hpekNZNzBaVTVoRXp0V1pFaFE?oc=5",
+     "source": "ライブドアニュース",
+     "published": "2026-12-28T09:28+09:00"
+    },
+    {
+     "title": "決算プラス・インパクト銘柄・寄付 … 宝＆ＣＯ、オークワ (12月25日発表分)(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSm91aDZWOWpydXdfY2hNY25YX2RWYjVHclZUYzZUZVNGWmE2Q0VHMTI0WV9Kajk5bzcwMEtYYWRuTGRMSmkzbUlsdUV1SGlqVzdscTFhaEN0NFdwRHNQZElPX3BjemlTS2ZjNjFkV3kwdl9mTG9yVXlNVC16UGJnZFJyZUFOVlE?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-28T09:28+09:00"
+    },
+    {
+     "title": "決算マイナス・インパクト銘柄・寄付 … Ｊフロント、高島屋、マルマエ (12月25日発表分)(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0pSRFJfa1NRdUo0SjNVS3NnbkVJMkNpMzdEOFZqVFNaZU85YzN4NEdkb3I5RFNBXzNwQm0xVi1jc2I3eWRiUzFSYnlkTy1uQzRvUW4yOWw4T245SFVBT29rbzB6UDBidkFDVTg2OWJlZzNnd3lQQnJsTlg4dHA5TktGeW9QTlk?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-28T09:28+09:00"
+    }
+   ]
+  }
+ ]
+}
