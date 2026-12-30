@@ -1,0 +1,290 @@
+{
+ "created_at": "2026-12-30T11:30+09:00",
+ "us_market": [
+  {
+   "label": "NYダウ",
+   "symbol": "^DJI",
+   "unit": "ドル",
+   "digits": 0,
+   "value": 50455.94140625,
+   "change": -25.98046875,
+   "change_pct": -0.05146489631343565,
+   "date": "2026-12-29"
+  },
+  {
+   "label": "S&P500",
+   "symbol": "^GSPC",
+   "unit": "",
+   "digits": 0,
+   "value": 7393.39990234375,
+   "change": -25.5703125,
+   "change_pct": -0.344661209837982,
+   "date": "2026-12-29"
+  },
+  {
+   "label": "半導体株指数（SOX）",
+   "symbol": "^SOX",
+   "unit": "",
+   "digits": 0,
+   "value": 9634.796875,
+   "change": -190.2734375,
+   "change_pct": -1.9366114587284322,
+   "date": "2026-12-29"
+  }
+ ],
+ "others": [
+  {
+   "label": "ドル円",
+   "symbol": "USDJPY=X",
+   "unit": "円",
+   "digits": 2,
+   "value": 162.73500061035156,
+   "change": 0.152008056640625,
+   "change_pct": 0.09349566904448547,
+   "date": "2026-12-30"
+  },
+  {
+   "label": "原油（WTI）",
+   "symbol": "CL=F",
+   "unit": "ドル",
+   "digits": 2,
+   "value": 78.23999786376953,
+   "change": -1.6500015258789062,
+   "change_pct": -2.065341768036988,
+   "date": "2026-12-29"
+  },
+  {
+   "label": "金",
+   "symbol": "GC=F",
+   "unit": "ドル",
+   "digits": 1,
+   "value": 3559.60009765625,
+   "change": -43.5,
+   "change_pct": -1.2072936865755168,
+   "date": "2026-12-29"
+  },
+  {
+   "label": "米10年債利回り",
+   "symbol": "^TNX",
+   "unit": "%",
+   "digits": 2,
+   "value": 5.064000129699707,
+   "change": 0.028000354766845703,
+   "change_pct": 0.5560038923397181,
+   "date": "2026-12-29"
+  },
+  {
+   "label": "恐怖指数（VIX）",
+   "symbol": "^VIX",
+   "unit": "",
+   "digits": 2,
+   "value": 15.550000190734863,
+   "change": 0.11999988555908203,
+   "change_pct": 0.7777050109249117,
+   "date": "2026-12-29"
+  }
+ ],
+ "outlook": {
+  "nikkei_close": 61021.98828125,
+  "futures": 61090.0,
+  "diff": 68.01171875,
+  "diff_pct": 0.11145444562792317
+ },
+ "previous_top": {
+  "taken_at": "2026-12-25T23:34+09:00",
+  "timing": "close_pm",
+  "rows": [
+   {
+    "code": "9366",
+    "name": "サンリツ",
+    "sector": "倉庫・運輸関連業",
+    "market": "スタンダード",
+    "price": 3320.0,
+    "change": 1375.0,
+    "change_pct": 70.69,
+    "trading_value": 7647620000.0
+   },
+   {
+    "code": "3727",
+    "name": "アプリックス",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 161.0,
+    "change": 31.0,
+    "change_pct": 23.85,
+    "trading_value": 251850000.0
+   },
+   {
+    "code": "5026",
+    "name": "トリプルアイズ",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 414.0,
+    "change": 78.0,
+    "change_pct": 23.21,
+    "trading_value": 590320000.0
+   },
+   {
+    "code": "8105",
+    "name": "Ｂｉｔｃｏｉｎ　Ｊａｐａｎ",
+    "sector": "卸売業",
+    "market": "スタンダード",
+    "price": 71.0,
+    "change": 13.0,
+    "change_pct": 22.41,
+    "trading_value": 749770000.0
+   },
+   {
+    "code": "5724",
+    "name": "アサカ理研",
+    "sector": "非鉄金属",
+    "market": "スタンダード",
+    "price": 2389.0,
+    "change": 400.0,
+    "change_pct": 20.11,
+    "trading_value": 1137400000.0
+   },
+   {
+    "code": "9565",
+    "name": "ＧＬＯＥ",
+    "sector": "サービス業",
+    "market": "グロース",
+    "price": 618.0,
+    "change": 100.0,
+    "change_pct": 19.31,
+    "trading_value": 28800000.0
+   },
+   {
+    "code": "3858",
+    "name": "ユビキタスＡＩ",
+    "sector": "情報・通信業",
+    "market": "スタンダード",
+    "price": 980.0,
+    "change": 150.0,
+    "change_pct": 18.07,
+    "trading_value": 14828480000.0
+   },
+   {
+    "code": "4498",
+    "name": "サイバートラスト",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 3400.0,
+    "change": 500.0,
+    "change_pct": 17.24,
+    "trading_value": 39316920000.0
+   },
+   {
+    "code": "4967",
+    "name": "小林製薬",
+    "sector": "化学",
+    "market": "プライム",
+    "price": 6934.0,
+    "change": 1000.0,
+    "change_pct": 16.85,
+    "trading_value": 1371550000.0
+   },
+   {
+    "code": "7068",
+    "name": "フィードフォースグループ",
+    "sector": "サービス業",
+    "market": "グロース",
+    "price": 575.0,
+    "change": 80.0,
+    "change_pct": 16.16,
+    "trading_value": 130240000.0
+   }
+  ],
+  "details": {},
+  "file": "2026-12-25_2334_close_pm.json"
+ },
+ "news": [
+  {
+   "label": "アメリカの市場",
+   "items": [
+    {
+     "title": "30日のインド市場見通し：売り先行か、米金利高など外部環境の悪化が圧迫材料へ(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORk5HY1ZBRDAyNHJvLTBmMk90ZGFSNDhwMS1aRTExb1pqdUdJanJpVjVPM25pRG51NjJWNmlNdXNHN0xURTU3REM2emRueE9yeElTSy03dy15VlVaS0NxTnV0NnNhZGZfd2xNVVROc0FLNGRmVHBHcXlBNjhMMVJsTzhfRXlncG8?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-30T11:16+09:00"
+    },
+    {
+     "title": "概況からBRICsを知ろう ロシア株式市場は小反発、経済指標の改善を好感も上値重い(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMnVEOXF5dF9nV1BYNVZUTmNHR2R2bWFwcUpCSjVfY015ZGRiNGd2eC1XR1VnUFhqaFgzUzh1T2Q5V3h5QWR5VVRZNTh6ZE41Q0U3RndHck10ZGd4T2tEblZuNG5NUHh4MjRSd19BMWJWQm5VUE9FUkFwaGV5RlBLNjkwdjUzakE?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-30T10:19+09:00"
+    },
+    {
+     "title": "マイクロン・テクノロジー、クラウドストライク・ホールディングス 海外市場ビュー&米国株ピックアップ（12月30日）",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6S0J1aVo3OGw2T2pOaHpKcUdPdVJrZ2Robi1jMUhxMUY1djJ1c1UzRFFjVVRiSVdsSVlwMzlTdGxoUUJiZUw5WTB4VDRqSzhDVHhEUFBNMGhvaDZyTnZTLXlUWkFoN0ViSVhWTlNLZ2Etd1JwanlLdERiekxqQQ?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-12-30T10:11+09:00"
+    },
+    {
+     "title": "日経平均株価の指数情報・推移",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-30T09:00+09:00"
+    }
+   ]
+  },
+  {
+   "label": "日本の市場・見通し",
+   "items": [
+    {
+     "title": "【通貨別まとめと見通し】南アフリカランド円：9.04円台で底打ち後に9.15円台へ反発、年末の円売りとリスク警戒が交錯し9.08〜9.13円",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tT3R5NWVza3BGTThsaXhVWmpmQ0Uwdm5QQ2FlZW14TlVCcVprTFlFSzg0bTI1Mm0yQ2Z3QW5QVW14TEkwdEJJRQ?oc=5",
+     "source": "みんかぶ FX/為替",
+     "published": "2026-12-30T11:04+09:00"
+    },
+    {
+     "title": "米国人の新年の抱負、「痩せる」が首位陥落 痩せ薬株とジム株の明暗",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hQTlNRkE5LXNmU2pZbVBsR2RVdkFBZ2dSMDItaGZrOTlXQm9fVXdSNVBRYUdOVUFaYWdjcTRnUEJGcjFuVmRPaFVfTnJaYUdibldUMndXNW0yQQ?oc=5",
+     "source": "トウシル",
+     "published": "2026-12-30T11:00+09:00"
+    },
+    {
+     "title": "【通貨別まとめと見通し】メキシコペソ円：8.02円台で底打ち後に8.20円台後半へ上昇、円売り主導の堅調地合いも高値警戒感と薄商いで8.16円台へ小反落",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1xN2NoOXRvN1ZBN0RMSVpvdnlvUlhmMld3aGFyUkkzcXZSXzBuQ1ppMWJ2RHEzUnozSi1FNWNCclBid0x2X3F6bg?oc=5",
+     "source": "みんかぶ FX/為替",
+     "published": "2026-12-30T11:00+09:00"
+    },
+    {
+     "title": "【通貨別まとめと見通し】ポンド円：205円台後半で底打ち後に208.40円へ反発、英景気減速懸念と大型M＆A期待が交錯し207円台前半へ押し",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHMHpJS3FoS25QaXN5N0hOY2FHU3hLV3NNYjdFSGxLTHNjcVFiUnNZN2ZQQ3RhS3FKaF9SZ1hGRFktMjNUbW5YZQ?oc=5",
+     "source": "みんかぶ FX/為替",
+     "published": "2026-12-30T10:59+09:00"
+    }
+   ]
+  },
+  {
+   "label": "会社の発表・決算",
+   "items": [
+    {
+     "title": "クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44LUVXTWV3RVAxeTNQUzUzbWNjUVdocDRmVXAxWGJsck9pWE9VeEZsWHpEU2lLcnkxakVZWVJLRWw1am5zOWMyZnFmMFlWT3BzU2c?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-30T10:24+09:00"
+    },
+    {
+     "title": "決算プラス・インパクト銘柄・寄付 … ピックルス (12月29日発表分)",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TOTI1bGFfWTE5am9DN2kzRGh4S2FzaVhxTHJtYThIVVNVT0RYTERlWXlUdWNJSml4elhfaWFMb2c1VUlZTTNqY0hFY1JQQ21adDZoUmdvaWtNSkF6WUNxU09B?oc=5",
+     "source": "株探",
+     "published": "2026-12-30T09:28+09:00"
+    },
+    {
+     "title": "決算プラス・インパクト銘柄・寄付 … ピックルス (12月29日発表分)(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTJqOU9ySGR2VjFuTzJhYms4Y0k1RWI1eF9tS3dQRnZSY0FaQVJfLUQxZFBSYllHNmpyTERldGFVdHlxSUlUVXhxbldpbk9KMktKd2xkS01xZEVaNWRpa1ZScnl0VDYzcVJlU3ptU0lWTjhPVHpfWVU2N3c5SlpKem9CZGVLbXM?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-30T09:28+09:00"
+    },
+    {
+     "title": "Ｍ＆Ａロイヤルアドバイザリー(株)【669A】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fSGtqMDVxQUJDejF0aDVYR2pieWsyek5iRmlXc2wzNHc1RndSbjNWZXBUV1dVRWFTZGxfcmZDdDd6MGF3bkRFbk1NNnpxeDFUQ0E?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-30T09:16+09:00"
+    }
+   ]
+  }
+ ]
+}
