@@ -1,0 +1,300 @@
+{
+ "created_at": "2026-12-31T11:16+09:00",
+ "us_market": [
+  {
+   "label": "NYダウ",
+   "symbol": "^DJI",
+   "unit": "ドル",
+   "digits": 0,
+   "value": 49962.51171875,
+   "change": -493.4296875,
+   "change_pct": -0.9779416927871987,
+   "date": "2026-12-30"
+  },
+  {
+   "label": "S&P500",
+   "symbol": "^GSPC",
+   "unit": "",
+   "digits": 0,
+   "value": 7331.43994140625,
+   "change": -61.9599609375,
+   "change_pct": -0.8380442253347886,
+   "date": "2026-12-30"
+  },
+  {
+   "label": "ナスダック",
+   "symbol": "^IXIC",
+   "unit": "",
+   "digits": 0,
+   "value": 24729.818359375,
+   "change": -206.51171875,
+   "change_pct": -0.8281560201641613,
+   "date": "2026-12-30"
+  },
+  {
+   "label": "半導体株指数（SOX）",
+   "symbol": "^SOX",
+   "unit": "",
+   "digits": 0,
+   "value": 9491.3505859375,
+   "change": -143.44921875,
+   "change_pct": -1.4888655878475987,
+   "date": "2026-12-30"
+  }
+ ],
+ "others": [
+  {
+   "label": "ドル円",
+   "symbol": "USDJPY=X",
+   "unit": "円",
+   "digits": 2,
+   "value": 162.3509979248047,
+   "change": -0.3849945068359375,
+   "change_pct": -0.23657612620493484,
+   "date": "2026-12-31"
+  },
+  {
+   "label": "原油（WTI）",
+   "symbol": "CL=F",
+   "unit": "ドル",
+   "digits": 2,
+   "value": 78.48999786376953,
+   "change": -0.44000244140625,
+   "change_pct": -0.5574590646205801,
+   "date": "2026-12-30"
+  },
+  {
+   "label": "金",
+   "symbol": "GC=F",
+   "unit": "ドル",
+   "digits": 1,
+   "value": 3541.699951171875,
+   "change": -22.5,
+   "change_pct": -0.6312777147253534,
+   "date": "2026-12-30"
+  },
+  {
+   "label": "米10年債利回り",
+   "symbol": "^TNX",
+   "unit": "%",
+   "digits": 2,
+   "value": 5.056000232696533,
+   "change": -0.007999897003173828,
+   "change_pct": -0.15797584514770646,
+   "date": "2026-12-30"
+  },
+  {
+   "label": "恐怖指数（VIX）",
+   "symbol": "^VIX",
+   "unit": "",
+   "digits": 2,
+   "value": 16.81999969482422,
+   "change": 1.2699995040893555,
+   "change_pct": 8.167199283033177,
+   "date": "2026-12-30"
+  }
+ ],
+ "outlook": {
+  "nikkei_close": 60755.80859375,
+  "futures": 60460.0,
+  "diff": -295.80859375,
+  "diff_pct": -0.48688117333431924
+ },
+ "previous_top": {
+  "taken_at": "2026-12-30T23:55+09:00",
+  "timing": "close_pm",
+  "rows": [
+   {
+    "code": "1813",
+    "name": "不動テトラ",
+    "sector": "建設業",
+    "market": "プライム",
+    "price": 5770.0,
+    "change": 1620.0,
+    "change_pct": 39.04,
+    "trading_value": 3917250000.0
+   },
+   {
+    "code": "4288",
+    "name": "アズジェント",
+    "sector": "情報・通信業",
+    "market": "スタンダード",
+    "price": 1325.0,
+    "change": 253.0,
+    "change_pct": 23.6,
+    "trading_value": 7864940000.0
+   },
+   {
+    "code": "4395",
+    "name": "アクリート",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 2107.0,
+    "change": 400.0,
+    "change_pct": 23.43,
+    "trading_value": 30646100000.0
+   },
+   {
+    "code": "3646",
+    "name": "駅探",
+    "sector": "情報・通信業",
+    "market": "スタンダード",
+    "price": 487.0,
+    "change": 80.0,
+    "change_pct": 19.66,
+    "trading_value": 475260000.0
+   },
+   {
+    "code": "3744",
+    "name": "サイオス",
+    "sector": "情報・通信業",
+    "market": "スタンダード",
+    "price": 624.0,
+    "change": 100.0,
+    "change_pct": 19.08,
+    "trading_value": 402730000.0
+   },
+   {
+    "code": "4582",
+    "name": "シンバイオ製薬",
+    "sector": "医薬品",
+    "market": "グロース",
+    "price": 105.0,
+    "change": 14.0,
+    "change_pct": 15.38,
+    "trading_value": 2333190000.0
+   },
+   {
+    "code": "9444",
+    "name": "トーシンホールディングス",
+    "sector": "情報・通信業",
+    "market": "スタンダード",
+    "price": 158.0,
+    "change": 21.0,
+    "change_pct": 15.33,
+    "trading_value": 215590000.0
+   },
+   {
+    "code": "7794",
+    "name": "イーディーピー",
+    "sector": "その他製品",
+    "market": "グロース",
+    "price": 784.0,
+    "change": 100.0,
+    "change_pct": 14.62,
+    "trading_value": 30580000.0
+   },
+   {
+    "code": "618A",
+    "name": "ＫＯＭＰＥＩＴＯ",
+    "sector": "サービス業",
+    "market": "グロース",
+    "price": 2148.0,
+    "change": 273.0,
+    "change_pct": 14.56,
+    "trading_value": 1424550000.0
+   },
+   {
+    "code": "7776",
+    "name": "セルシード",
+    "sector": "精密機器",
+    "market": "グロース",
+    "price": 238.0,
+    "change": 30.0,
+    "change_pct": 14.42,
+    "trading_value": 3627000000.0
+   }
+  ],
+  "details": {},
+  "file": "2026-12-30_2355_close_pm.json"
+ },
+ "news": [
+  {
+   "label": "アメリカの市場",
+   "items": [
+    {
+     "title": "NYダウの指数情報・推移",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RX1F0c3NoRW1WOGhKVzFzd0tzWTlBS0NtMVZFbUUyZm14Z1Y5VWhzMjctd201Y2RMTFhBSGx0Rmdqc0ZFY1R2VzZUUG9PVjdUaXc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-31T09:53+09:00"
+    },
+    {
+     "title": "米国株式市場は大幅続落、過剰な利上げを警戒／海外市場動向(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMWd6R3F3S3Zvelg0Qm1oWTM0YXIzOWphQVBBbXpvWlhBTTFLdFJIMTFOX0RUNmRCMWpwVmczNFhVVVBsa3BmcTF6RDhVVU9IQ1FtVDhWSVF0RWhqbm12WmdXWDZYWnUxdjN1VDNwZUZLZEI5cV82OFNOTXRHb2k2SUlGTlFNQVU?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-31T08:02+09:00"
+    },
+    {
+     "title": "米国市場データ ＮＹダウは493ドル安と3日続落 （12月30日）(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQjlDQTRES05XdS00NXJqQnJRVWU4WFBQVFJBa0pNZGh5X014VDlVUVFnZFVkNFZ6OFYtMHlLQzRpY3FDQnB1elNPZlV1VHF5SFZ1OGxnYmVKVVBuM2dqUWc5SzBBNzZiS0hKZkpmUUIwVmFEd0lZQWRGVkNZOHI2MU1IaXF5NVE?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-31T07:57+09:00"
+    },
+    {
+     "title": "30日の米国市場ダイジェスト：米国株式市場は大幅続落、過剰な利上げを警戒(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVhET21DZFMyejc5bmJwX25vNl9oZy1vakxaZ29rRFdxTGZ5Z014MWZ1YlE1ZUJlWlZJNndwcGxPaHlZdC1NN2RCbWN4a3lodG93aW5XaUNUZEF2U2hxV2RVemFnbXhrdkp4N0RzaV9mbUZUbDh0eFZyRUEzMTRzX0s1MjB1NGs?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-31T07:28+09:00"
+    }
+   ]
+  },
+  {
+   "label": "日本の市場・見通し",
+   "items": [
+    {
+     "title": "税務調査で狙われる「相続税」の申告漏れ、8割超が追徴課税の対象に…？年末年始の帰省中、家族に話したくなる税務調査の実態【税理士が事例解説】",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vNnAxaUVTMDhrU3FxMmd1WUR5ZzUyaGJoTnk1SkRTSXNnRnNSSkg3UGZRSlhpNkZaWTdBLWdTNEJhM0o2WlZfa2ZLQjR3cGtXaWQ4TmdPWU1lZw?oc=5",
+     "source": "トウシル",
+     "published": "2026-12-31T11:00+09:00"
+    },
+    {
+     "title": "フィデリティ・グロース・オポチュニティ・ファンドDコース(毎月決算・予想分配金提示型・為替ヘッジなし)の基準価額・投資信託情報",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmRDBqUy1NN1RvMWxlUlktYXF5c0ktZXJvQm9FS00wVDk4SlhWa0VwM280ZUdadjIzODVESVVmXzhjMzY5Y2h2cmxDT3dWVzJaWE5odg?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-31T09:33+09:00"
+    },
+    {
+     "title": "(株)ワイズホールディングス【5955】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNdHlpcE8zTTFvc3c5QTdORDVkSjgzd2VZNnR1bkZZdXRjbkszeGtqRFBTTk9scGl3aE56QVhYSUI5V2V0UHJzUXQteExqazJrWHc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-31T08:50+09:00"
+    },
+    {
+     "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-31T08:45+09:00"
+    }
+   ]
+  },
+  {
+   "label": "会社の発表・決算",
+   "items": [
+    {
+     "title": "「織り込み済み」で片づける前に。決算と需給から2027年の日本株を考える10冊｜日本個別株デューデリジェンスセンター",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80U2Z3MVVJTUFHanZBejNCVW9kWXhpMHhJdnM0a1l2ZU45X1hqYmhRQktrakVmLUliWTB3a0UtUm0yMFpaME1pT1k4RVpEMHI3Tm02Qjh3b1FDV1E?oc=5",
+     "source": "note",
+     "published": "2026-12-31T09:30+09:00"
+    },
+    {
+     "title": "Ｍ＆Ａロイヤルアドバイザリー(株)【669A】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fSGtqMDVxQUJDejF0aDVYR2pieWsyek5iRmlXc2wzNHc1RndSbjNWZXBUV1dVRWFTZGxfcmZDdDd6MGF3bkRFbk1NNnpxeDFUQ0E?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-31T08:49+09:00"
+    },
+    {
+     "title": "9000台を付け、5100台に沈んだ韓国総合株価指数（KOSPI）…「新年最初の反発のカギはサムスン電子の業績・CES」【きょうの報告書】",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83dmJ0NzltS2FiSUI4a2FWQ1pORk9aaGVZMVIwR09RODVCNWJZcjJVMTdzSEg3aG11aHg1SXUwWWt6VkxqUnB3cHd6WG5DWkE?oc=5",
+     "source": "매일경제",
+     "published": "2026-12-31T08:48+09:00"
+    },
+    {
+     "title": "米ホーム・デポ、ウォール街の下落局面で1.78%安 既存店売上の伸び悩みが第4四半期決算の重荷に",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvTFFOTzNVMXBfMWVsbmdicXV1Y1FUckR2MFJFQnZKbFZhMHFDaUxrVTZvR1RTal9WdE42RGRjYXZHNDZjVzZrRDNGaGYxNkZFeklMSnZOb2FYU2FSbmllUFlCTmdmRmticXpvekU5dklld0JQ?oc=5",
+     "source": "BigGo ファイナンス",
+     "published": "2026-12-31T08:05+09:00"
+    }
+   ]
+  }
+ ]
+}
