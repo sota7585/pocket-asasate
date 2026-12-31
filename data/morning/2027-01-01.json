@@ -1,0 +1,290 @@
+{
+ "created_at": "2027-01-01T07:00+09:00",
+ "us_market": [
+  {
+   "label": "NYダウ",
+   "symbol": "^DJI",
+   "unit": "ドル",
+   "digits": 0,
+   "value": 49520.78125,
+   "change": -441.73046875,
+   "change_pct": -0.8841238231508397,
+   "date": "2026-12-31"
+  },
+  {
+   "label": "S&P500",
+   "symbol": "^GSPC",
+   "unit": "",
+   "digits": 0,
+   "value": 7265.60986328125,
+   "change": -65.830078125,
+   "change_pct": -0.8979147159510537,
+   "date": "2026-12-31"
+  },
+  {
+   "label": "半導体株指数（SOX）",
+   "symbol": "^SOX",
+   "unit": "",
+   "digits": 0,
+   "value": 9339.9208984375,
+   "change": -151.4287109375,
+   "change_pct": -1.595439185886982,
+   "date": "2026-12-31"
+  }
+ ],
+ "others": [
+  {
+   "label": "ドル円",
+   "symbol": "USDJPY=X",
+   "unit": "円",
+   "digits": 2,
+   "value": 162.88900756835938,
+   "change": 0.15301513671875,
+   "change_pct": 0.09402660986814748,
+   "date": "2026-12-31"
+  },
+  {
+   "label": "原油（WTI）",
+   "symbol": "CL=F",
+   "unit": "ドル",
+   "digits": 2,
+   "value": 80.62999725341797,
+   "change": 4.269996643066406,
+   "change_pct": 5.591928508297506,
+   "date": "2026-12-31"
+  },
+  {
+   "label": "金",
+   "symbol": "GC=F",
+   "unit": "ドル",
+   "digits": 1,
+   "value": 3584.800048828125,
+   "change": 51.199951171875,
+   "change_pct": 1.4489458273966749,
+   "date": "2026-12-31"
+  },
+  {
+   "label": "米10年債利回り",
+   "symbol": "^TNX",
+   "unit": "%",
+   "digits": 2,
+   "value": 5.199999809265137,
+   "change": 0.14399957656860352,
+   "change_pct": 2.848092759912779,
+   "date": "2026-12-31"
+  },
+  {
+   "label": "恐怖指数（VIX）",
+   "symbol": "^VIX",
+   "unit": "",
+   "digits": 2,
+   "value": 17.690000534057617,
+   "change": 0.8700008392333984,
+   "change_pct": 5.172418876446905,
+   "date": "2026-12-31"
+  }
+ ],
+ "outlook": {
+  "nikkei_close": 61060.4609375,
+  "futures": 60185.0,
+  "diff": -875.4609375,
+  "diff_pct": -1.433760774253079
+ },
+ "previous_top": {
+  "taken_at": "2026-12-30T23:55+09:00",
+  "timing": "close_pm",
+  "rows": [
+   {
+    "code": "1813",
+    "name": "不動テトラ",
+    "sector": "建設業",
+    "market": "プライム",
+    "price": 5770.0,
+    "change": 1620.0,
+    "change_pct": 39.04,
+    "trading_value": 3917250000.0
+   },
+   {
+    "code": "4288",
+    "name": "アズジェント",
+    "sector": "情報・通信業",
+    "market": "スタンダード",
+    "price": 1325.0,
+    "change": 253.0,
+    "change_pct": 23.6,
+    "trading_value": 7864940000.0
+   },
+   {
+    "code": "4395",
+    "name": "アクリート",
+    "sector": "情報・通信業",
+    "market": "グロース",
+    "price": 2107.0,
+    "change": 400.0,
+    "change_pct": 23.43,
+    "trading_value": 30646100000.0
+   },
+   {
+    "code": "3646",
+    "name": "駅探",
+    "sector": "情報・通信業",
+    "market": "スタンダード",
+    "price": 487.0,
+    "change": 80.0,
+    "change_pct": 19.66,
+    "trading_value": 475260000.0
+   },
+   {
+    "code": "3744",
+    "name": "サイオス",
+    "sector": "情報・通信業",
+    "market": "スタンダード",
+    "price": 624.0,
+    "change": 100.0,
+    "change_pct": 19.08,
+    "trading_value": 402730000.0
+   },
+   {
+    "code": "4582",
+    "name": "シンバイオ製薬",
+    "sector": "医薬品",
+    "market": "グロース",
+    "price": 105.0,
+    "change": 14.0,
+    "change_pct": 15.38,
+    "trading_value": 2333190000.0
+   },
+   {
+    "code": "9444",
+    "name": "トーシンホールディングス",
+    "sector": "情報・通信業",
+    "market": "スタンダード",
+    "price": 158.0,
+    "change": 21.0,
+    "change_pct": 15.33,
+    "trading_value": 215590000.0
+   },
+   {
+    "code": "7794",
+    "name": "イーディーピー",
+    "sector": "その他製品",
+    "market": "グロース",
+    "price": 784.0,
+    "change": 100.0,
+    "change_pct": 14.62,
+    "trading_value": 30580000.0
+   },
+   {
+    "code": "618A",
+    "name": "ＫＯＭＰＥＩＴＯ",
+    "sector": "サービス業",
+    "market": "グロース",
+    "price": 2148.0,
+    "change": 273.0,
+    "change_pct": 14.56,
+    "trading_value": 1424550000.0
+   },
+   {
+    "code": "7776",
+    "name": "セルシード",
+    "sector": "精密機器",
+    "market": "グロース",
+    "price": 238.0,
+    "change": 30.0,
+    "change_pct": 14.42,
+    "trading_value": 3627000000.0
+   }
+  ],
+  "details": {},
+  "file": "2026-12-30_2355_close_pm.json"
+ },
+ "news": [
+  {
+   "label": "アメリカの市場",
+   "items": [
+    {
+     "title": "米国株式市場＝続落、原油高・金利上昇が重し 年間上昇率22年以来の低水準(ロイター)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaHdGQVdTZy1vOXgtaUpUTGZGSGU0MllMQzdlT1g5WV9iV19pWVZrUWw0Yk5MdFFoRTM1Q2JDYWlGc1Y3cFIzd0RuTkJhRHZLUUpJXzB2WTRZTVhQREhhdFdwUnNJWEk0bEFnMWg0ZXBXRjNNaUpVRVJtYWZUV19DcnFrR21nTVk?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2027-01-01T06:48+09:00"
+    },
+    {
+     "title": "NYダウの指数情報・推移",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RX1F0c3NoRW1WOGhKVzFzd0tzWTlBS0NtMVZFbUUyZm14Z1Y5VWhzMjctd201Y2RMTFhBSGx0Rmdqc0ZFY1R2VzZUUG9PVjdUaXc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2027-01-01T06:14+09:00"
+    },
+    {
+     "title": "TOPIXの指数情報・推移",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2027-01-01T03:52+09:00"
+    },
+    {
+     "title": "マーケットカレンダー",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGJUZUhSN0sxUnVsR0JTNzhDS2F0Z2YxelJYTktZN2FWbVNtOWFkM2hNcm9KMW9lU0xhOHRRWHJpT3dFM1JZUGVKdWlrN2dGcUk0STFId2RibDh0aXdCb0x6Mjd2TkhmQTZVNEVyREQySk9mS1NpaG1OX0UwSy05T0NINF9pSk5CMDJUYmpqbzRBdw?oc=5",
+     "source": "日本経済新聞",
+     "published": "2027-01-01T00:27+09:00"
+    }
+   ]
+  },
+  {
+   "label": "日本の市場・見通し",
+   "items": [
+    {
+     "title": "Ｎｅｗｓモーニングサテライト(テレ東、2027/1/8 05:45 OA)の番組情報ページ",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3dlUGRiOFluU1dwUWVTWTVqUnQtQVJaaXNqaDlNd3RBZW5YRFl4aHNjZ09WbXBqdkhJa3NjWXNZeVNSX0I1U29nWURPWTVva0hEZHZPaE9abHJUeDg5MmozekY4a2NmRDVuNDdEdTRudVZKdDZXeGFGbjZhdVl5TXpRdEdpMVlGRl90VFB2Yw?oc=5",
+     "source": "tv-tokyo.co.jp",
+     "published": "2027-01-01T05:43+09:00"
+    },
+    {
+     "title": "世界半導体関連フォーカスファンド【09311239】：基準価格・投資信託情報",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02b3VKZ1V6cWlQdHBWY3BjYWlFcjMzdDZ5NjdPYS1teEd4cVZfUzZfdkhnZzl2d2lIVkRTMjd0T21aZ1ZSYi1hWndSamVZYUt2c09iWg?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2027-01-01T05:30+09:00"
+    },
+    {
+     "title": "上海総合の指数情報・推移",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zMWx0VTFVaVVGaUpJMzFWU2tYRGpqazJ1M1FJVnViUVU0djVkTW16eE1Hc3RROWdoLXJaVUVydk5TakQxZXBRMWhvcUp3dWVZd3J6RFZR?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2027-01-01T04:58+09:00"
+    },
+    {
+     "title": "ウォール街恒例「びっくり予想」 27年はトランプ氏辞任や原油60ドル",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kaTJFSXVMWXVIRE9JemthdHNmZjlXMUs1MXlsaV9tTzBrNS1IY3Y3QmhtLXdrYWRtaGUzZTdER2hzeWZNWFM4T1U0RE1QeEJLdnJaMHRSbHlRbzltV1YxRzRvRDItUGs2dFhuTA?oc=5",
+     "source": "日本経済新聞",
+     "published": "2027-01-01T04:51+09:00"
+    }
+   ]
+  },
+  {
+   "label": "会社の発表・決算",
+   "items": [
+    {
+     "title": "Ｍ＆Ａロイヤルアドバイザリー(株)【669A】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fSGtqMDVxQUJDejF0aDVYR2pieWsyek5iRmlXc2wzNHc1RndSbjNWZXBUV1dVRWFTZGxfcmZDdDd6MGF3bkRFbk1NNnpxeDFUQ0E?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2027-01-01T05:30+09:00"
+    },
+    {
+     "title": "ＨｉＪｏＪｏ Ｐａｒｔｎｅｒｓ(株)【657A】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JR2YzLTVMS1BoV3lTOFRHem5YMVM4YmtiOTVna25WWW9TRHNLNWNjdFFDak51Mk5jQTFBSzFsUEJDeE83Ry1RTFJ4ckp3d0gxNkE?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2027-01-01T05:26+09:00"
+    },
+    {
+     "title": "(株)アドバンスクリエイト【8798】：株価・株式情報",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkZkFLWXdLR0ppbW1RT1dHMWlWRS1TV3lBTF90cnRRUE50Ql9iYmR0M21XcjVTMXFtOW8xNGo1OVZzYWhGUVZ0bl9rN1JVd05JdUE?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2027-01-01T04:58+09:00"
+    },
+    {
+     "title": "ジャパニアス(株)【9558】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnOGx2SkJSbUpvb3h4TUQtWlpZTmt1WWVsVDJYSElMODdSQTMxSjUwUG43V1ZJNDBlb29paDZXdzZVX3JFdGJ1Nkc0SG9OWkJHR1E?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "published": "2027-01-01T04:27+09:00"
+    }
+   ]
+  }
+ ]
+}
