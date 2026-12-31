@@ -19,16 +19,20 @@ import yfinance as yf
 
 DATA_DIR = Path(__file__).parent / "data"
 LIST_FILE = DATA_DIR / "companies.csv"
+SHARES_FILE = DATA_DIR / "shares.csv"   # 会社ごとの株の数（時価総額＝株価×株の数 に使う）
 SNAPSHOT_DIR = DATA_DIR / "snapshots"
 
 JPX_PAGE = "https://www.jpx.co.jp/markets/statistics-equities/misc/01.html"
 JST = ZoneInfo("Asia/Tokyo")
 
-TOP_N = 100      # アプリに出す社数
-KEEP_ROWS = 400  # 記録に残す社数（アプリで売買代金で絞っても100社そろうように多めに残す）
+TOP_N = 100      # アプリに出す社数（記録には、どう絞っても足りるよう値上がりした会社をすべて残す）
 KEEP_DAYS = 60   # 記録を残す日数（それより古い記録は消して、置き場所がいっぱいにならないようにする）
+SHARES_PER_RUN = 150   # 1回の実行で株の数を集め直す社数（全社をいっぺんに集めると15分ほどかかるため少しずつ）
 # ページの「売買代金で絞る」の選択肢（円）。0 は「除かない」
 TRADING_VALUE_STEPS = [0, 10_000_000, 100_000_000, 1_000_000_000]
+# アプリの「市場」と「時価総額」の絞り込み
+MARKETS = ["プライム", "スタンダード", "グロース"]
+MARKET_CAP_STEPS = [(0, 10_000_000_000), (10_000_000_000, 100_000_000_000), (100_000_000_000, float("inf"))]
 
 # 取引所が決めた区切り
 TIMINGS = {
@@ -72,12 +76,58 @@ def load_company_list() -> pd.DataFrame:
     return pd.read_csv(LIST_FILE, dtype={"code": str}, encoding="utf-8-sig")
 
 
-def fetch_top_gainers(top_n: int = 10, min_trading_value: float = 0) -> pd.DataFrame:
-    """全上場株の値上がり率を計算して、上位 top_n 社を返す。
+def load_shares() -> dict[str, float]:
+    """保存してある株の数（会社コード → 株数）。"""
+    if not SHARES_FILE.exists():
+        return {}
+    df = pd.read_csv(SHARES_FILE, dtype={"code": str})
+    return dict(zip(df["code"], df["shares"]))
+
+
+def update_shares(limit: int | None = SHARES_PER_RUN, workers: int = 8) -> int:
+    """株の数を集めて保存する。
+
+    まだ持っていない会社を優先し、そのあと古い順に、最大 limit 社まで集め直す（limit=None なら全社）。
+    株の数はめったに変わらないので、毎回少しずつ新しくすれば十分。集めた社数を返す。
+    """
+    from concurrent.futures import ThreadPoolExecutor
+
+    codes = list(load_company_list()["code"])
+    if SHARES_FILE.exists():
+        old = pd.read_csv(SHARES_FILE, dtype={"code": str})
+        old = old[old["code"].isin(codes)]
+    else:
+        old = pd.DataFrame(columns=["code", "shares", "updated"])
+    have = set(old["code"])
+    order = [c for c in codes if c not in have] + list(old.sort_values("updated")["code"])
+    targets = order if limit is None else order[:limit]
+
+    def get(code):
+        try:
+            v = yf.Ticker(f"{code}.T").fast_info["shares"]
+            return code, float(v) if v else None
+        except Exception:
+            return code, None
+
+    logging.getLogger("yfinance").setLevel(logging.CRITICAL)
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        got = {c: v for c, v in pool.map(get, targets) if v}
+    today = datetime.now(JST).strftime("%Y-%m-%d")
+    new = pd.DataFrame({"code": list(got), "shares": list(got.values()), "updated": today})
+    merged = pd.concat([old[~old["code"].isin(got)], new]).sort_values("code")
+    DATA_DIR.mkdir(exist_ok=True)
+    merged.to_csv(SHARES_FILE, index=False)
+    return len(got)
+
+
+def fetch_top_gainers(top_n: int | None = 10, min_trading_value: float = 0) -> pd.DataFrame:
+    """全上場株の値上がり率を計算して、上位 top_n 社を返す（top_n=None なら全社）。
 
     min_trading_value: 売買代金（円）がこれ未満の会社は除く。
+    時価総額（market_cap）は 株価×保存してある株の数。株の数がまだない会社は空になる。
     """
     companies = load_company_list()
+    shares = load_shares()
     prices = _download_prices([f"{c}.T" for c in companies["code"]])
 
     rows = []
@@ -96,6 +146,7 @@ def fetch_top_gainers(top_n: int = 10, min_trading_value: float = 0) -> pd.DataF
             "change": last - prev_close,
             "change_pct": (last / prev_close - 1) * 100,
             "trading_value": last * volume,
+            "market_cap": last * shares[code] if code in shares else None,
             "date": p.index[-1].strftime("%Y-%m-%d"),
         })
 
@@ -103,7 +154,10 @@ def fetch_top_gainers(top_n: int = 10, min_trading_value: float = 0) -> pd.DataF
     # 一番新しい取引日のものだけ（取引停止中の会社を除く）
     result = result[result["date"] == result["date"].max()]
     result = result[result["trading_value"] >= min_trading_value]
-    return result.sort_values("change_pct", ascending=False).head(top_n).reset_index(drop=True)
+    result = result.sort_values("change_pct", ascending=False)
+    if top_n is not None:
+        result = result.head(top_n)
+    return result.reset_index(drop=True)
 
 
 def _download_prices(tickers: list[str], chunk: int = 300, retries: int = 4) -> dict[str, pd.DataFrame]:
@@ -135,28 +189,42 @@ def _download_prices(tickers: list[str], chunk: int = 300, retries: int = 4) -> 
 
 
 def detail_targets(df: pd.DataFrame) -> pd.DataFrame:
-    """詳しい情報を集める会社：絞り方（売買代金）ごとの上位 TOP_N 社を合わせたもの。"""
+    """詳しい情報を集める会社：絞り込み（売買代金・市場・時価総額）それぞれの上位 TOP_N 社を合わせたもの。
+
+    すべての組み合わせの分を集めると時間がかかりすぎるので、1つずつ絞ったときの上位だけにする。
+    """
     picked = [df[df["trading_value"] >= v].head(TOP_N) for v in TRADING_VALUE_STEPS]
+    picked += [df[df["market"] == m].head(TOP_N) for m in MARKETS]
+    picked += [df[(df["market_cap"] >= lo) & (df["market_cap"] < hi)].head(TOP_N) for lo, hi in MARKET_CAP_STEPS]
     return pd.concat(picked).drop_duplicates("code")
+
+
+# 記録に書く列（会社名・業種・市場は会社の一覧から引けるので書かない）
+ROW_COLUMNS = ["code", "price", "change", "change_pct", "trading_value", "market_cap"]
 
 
 def save_snapshot(df: pd.DataFrame, timing: str, details: dict | None = None) -> Path:
     """取得した結果を、あとから見返せるように保存する。
 
-    rows は値上がり率の高い順（最大 KEEP_ROWS 社）。上位 N 社は rows の先頭 N 件。
+    rows は値上がりした会社（値上がり率の高い順）。1社を [コード, 株価, 値上がり額, 値上がり率, 売買代金, 時価総額] の
+    並びで書いて、記録を小さくする。会社名・業種・市場は会社の一覧（companies.csv）から引く。
     details は会社コードごとの指標とニュース（あれば）。
     """
     SNAPSHOT_DIR.mkdir(parents=True, exist_ok=True)
     now = datetime.now(JST)
     path = SNAPSHOT_DIR / f"{now:%Y-%m-%d_%H%M}_{timing}.json"
-    # 記録が大きくなりすぎないよう、数字の桁を減らし、余白なしで書く
-    rows = df[["code", "name", "sector", "market", "price", "change", "change_pct", "trading_value"]].copy()
+    rows = df[df["change_pct"] > 0].copy()
+    if "market_cap" not in rows:
+        rows["market_cap"] = None
     rows["change_pct"] = rows["change_pct"].round(2)
     rows["trading_value"] = rows["trading_value"].round(-4)
+    rows["market_cap"] = rows["market_cap"].round(-6)
+    rows = rows[ROW_COLUMNS].astype(object).where(rows[ROW_COLUMNS].notna(), None)
     payload = {
         "taken_at": now.isoformat(timespec="minutes"),
         "timing": timing,
-        "rows": rows.to_dict(orient="records"),
+        "columns": ROW_COLUMNS,
+        "rows": rows.values.tolist(),
         "details": _compact_details(details or {}),
     }
     path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -193,13 +261,21 @@ def prune_snapshots(keep_days: int = KEEP_DAYS) -> int:
 
 
 def list_snapshots() -> list[dict]:
-    """保存済みの結果を新しい順に返す。"""
+    """保存済みの結果を新しい順に返す。rows は1社1つの辞書（会社名・業種・市場つき）にそろえて返す。"""
     if not SNAPSHOT_DIR.exists():
         return []
+    master = load_company_list().set_index("code")[["name", "sector", "market"]].to_dict("index")
     items = []
     for f in sorted(SNAPSHOT_DIR.glob("*.json"), reverse=True):
         data = json.loads(f.read_text(encoding="utf-8-sig"))
         data["file"] = f.name
+        if "columns" in data:   # 小さく書いた新しい記録
+            rows = []
+            for values in data["rows"]:
+                r = dict(zip(data["columns"], values))
+                r.update(master.get(r["code"], {"name": r["code"], "sector": "不明", "market": "不明"}))
+                rows.append(r)
+            data["rows"] = rows
         items.append(data)
     return items
 

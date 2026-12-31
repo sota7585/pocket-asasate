@@ -44,19 +44,50 @@ def run_morning() -> None:
         print("Discord に朝のまとめを送りました")
 
 
+def already_done(timing: str, now: datetime) -> bool:
+    """今日のその回が、もう済んでいるか。
+
+    ふだんは cron-job.org の合図で時刻どおりに動く。GitHub の予備の自動実行は何時間も遅れて
+    同じ回をもう一度動かそうとすることがあるので、済んでいたら何もしない（夜中に同じお知らせが届かないように）。
+    """
+    if timing == "manual":
+        return False
+    day = now.strftime("%Y-%m-%d")
+    if timing == "morning":
+        return (morning.MORNING_DIR / f"{day}.json").exists()
+    return any(ranking.SNAPSHOT_DIR.glob(f"{day}_*_{timing}.json"))
+
+
+# この時刻を過ぎたら、その回はもう動かさない（名前と中身が合わなくなるため）。
+# 例：「朝の寄り付き後」を夕方に動かすと、取引が終わったあとの株価になってしまう
+LATEST = {"morning": "12:00", "open_am": "11:00", "close_am": "12:30", "open_pm": "15:00", "close_pm": "23:59"}
+
+
+def too_late(timing: str, now: datetime) -> bool:
+    return timing in LATEST and now.strftime("%H:%M") > LATEST[timing]
+
+
 def main(timing: str) -> None:
+    now = datetime.now(ranking.JST)
+    name = ranking.TIMINGS.get(timing, "朝のまとめ").split("（")[0]
+    if already_done(timing, now):
+        print(f"今日（{now:%m/%d}）の「{name}」はもう済んでいるので、何もしません")
+        return
+    if too_late(timing, now):
+        print(f"「{name}」を動かすには遅すぎる時刻（{now:%H:%M}）なので、何もしません")
+        return
+
     if timing == "morning":
         run_morning()
         return
 
-    now = datetime.now(ranking.JST)
     # 月が変わったら会社の一覧を取り直す（新しく上場した会社を入れるため）
     if not ranking.LIST_FILE.exists() or now.day <= 7:
         ranking.update_company_list()
 
-    # アプリで「売買代金で絞る」ができるよう、多めに記録しておく
+    # アプリでどう絞っても100社そろうよう、値上がりした会社はすべて記録しておく
     log("全社の株価を集めはじめます")
-    top_all = ranking.fetch_top_gainers(top_n=ranking.KEEP_ROWS)
+    top_all = ranking.fetch_top_gainers(top_n=None)
     log("全社の株価を集めおわりました")
     if top_all.empty:
         print("株価が取れませんでした")
@@ -74,6 +105,10 @@ def main(timing: str) -> None:
     with ThreadPoolExecutor(max_workers=DETAIL_WORKERS) as pool:
         details = dict(zip((r.code for r in targets), pool.map(collect_detail, targets)))
     log(f"{len(details)} 社の詳しい情報を集めました")
+    # 株の数がまだなくて時価総額が空の会社は、詳しい情報で取れた時価総額で埋める
+    caps = {c: d["metrics"]["market_cap"] for c, d in details.items() if d["metrics"] and d["metrics"].get("market_cap")}
+    missing = top_all["market_cap"].isna() & top_all["code"].isin(caps)
+    top_all.loc[missing, "market_cap"] = top_all.loc[missing, "code"].map(caps)
     ranking.save_snapshot(top_all, timing, details)
     removed = ranking.prune_snapshots()
     if removed:
@@ -89,6 +124,13 @@ def main(timing: str) -> None:
     news_payload = notify.build_news_message(top, news)
     if news_payload:
         notify.send(news_payload)
+
+    # 最後に、時価総額の計算に使う株の数を少しずつ新しくする（まだない会社を優先）。
+    # 速報より先にやると、取得元に断られて肝心の株価が取れなくなることがあるので、最後に回す
+    try:
+        log(f"株の数を {ranking.update_shares()} 社ぶん新しくしました")
+    except Exception as e:
+        print(f"株の数を新しくできませんでした（次の回にやり直します）: {e}")
 
 
 if __name__ == "__main__":

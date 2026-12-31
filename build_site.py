@@ -38,6 +38,12 @@ def main() -> None:
             shutil.copy(f, OUT / "morning" / f.name)
             mornings.append({"file": f"morning/{f.name}", "created_at": data["created_at"]})
 
+    # 会社の一覧（コード → [会社名, 業種, 市場]）。新しい記録は会社名などを持たないので、アプリはここから引く
+    companies = ranking.load_company_list()
+    (OUT / "companies.json").write_text(json.dumps(
+        {r.code: [r.name, r.sector, r.market] for r in companies.itertuples()},
+        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
     manifest = {
         "generated_at": datetime.now(ranking.JST).isoformat(timespec="minutes"),
         "snapshots": snapshots,
