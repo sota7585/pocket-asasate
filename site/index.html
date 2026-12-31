@@ -218,6 +218,16 @@
     { v: 0, label: "除かない" }, { v: 1e7, label: "1千万円" }, { v: 1e8, label: "1億円" }, { v: 1e9, label: "10億円" },
   ];
   const COUNTS = [10, 50, 100];   // 何社まで見せるか
+  const MARKETS = [
+    { v: "", label: "すべて" }, { v: "プライム", label: "プライム" },
+    { v: "スタンダード", label: "スタンダード" }, { v: "グロース", label: "グロース" },
+  ];
+  const CAPS = [
+    { v: "", label: "すべて", lo: 0, hi: Infinity },
+    { v: "s", label: "100億円未満", lo: 0, hi: 1e10 },
+    { v: "m", label: "100〜1000億円", lo: 1e10, hi: 1e11 },
+    { v: "l", label: "1000億円以上", lo: 1e11, hi: Infinity },
+  ];
 
   // ---- 状態 ----
   let manifest = null;
@@ -231,10 +241,33 @@
   let filter = remember.get("filter", 0);
   let count = remember.get("count", 100);
   if (!COUNTS.includes(count)) count = 100;
+  let market = remember.get("market", "");
+  if (!MARKETS.some(m => m.v === market)) market = "";
+  let cap = remember.get("cap", "");
+  if (!CAPS.some(c => c.v === cap)) cap = "";
+  let companies = {};   // 会社コード → [会社名, 業種, 市場]（新しい記録は会社名などを持たないので、ここから引く）
 
   async function load(file) {
-    if (!cache[file]) cache[file] = await getJSON(file);
+    if (!cache[file]) cache[file] = normalize(await getJSON(file));
     return cache[file];
+  }
+  // 小さく書いた新しい記録（columns と、1社＝数字の並び）を、1社＝1つのまとまりに直す
+  function normalize(data) {
+    if (!data.columns) return data;
+    data.rows = data.rows.map(values => {
+      const r = Object.fromEntries(data.columns.map((c, i) => [c, values[i]]));
+      const [name, sector, mkt] = companies[r.code] || [r.code, "不明", "不明"];
+      return { ...r, name, sector, market: mkt };
+    });
+    return data;
+  }
+  // 絞り込みのボタン1列ぶんを作る
+  function chipRow(label, items, current, onPick, cols) {
+    return [
+      h("div", { class: "field", style: "margin-bottom:6px" }, label),
+      h("div", { class: "chips", style: `grid-template-columns:repeat(${cols},1fr)`, role: "group", "aria-label": label },
+        items.map(it => h("button", { type: "button", "aria-pressed": it.v === current, onclick: () => onPick(it.v) }, it.label))),
+    ];
   }
 
   function setTab(t) {
@@ -268,17 +301,21 @@
         `${when(s.taken_at)}　${TIMING[s.timing] || s.timing}`)));
     frag.append(h("label", { class: "field", for: "snap" }, "どの回を見るか"), sel);
 
-    frag.append(h("div", { class: "field", style: "margin-bottom:6px" }, "売買代金がこれより少ない会社は除く"));
-    frag.append(h("div", { class: "chips", role: "group", "aria-label": "売買代金で絞る" },
-      FILTERS.map(f => h("button", { type: "button", "aria-pressed": f.v === filter,
-        onclick: () => { filter = f.v; remember.set("filter", f.v); render(); } }, f.label))));
+    frag.append(...chipRow("市場", MARKETS, market, v => { market = v; remember.set("market", v); render(); }, 2));
+    frag.append(...chipRow("時価総額", CAPS, cap, v => { cap = v; remember.set("cap", v); render(); }, 2));
+    frag.append(...chipRow("売買代金がこれより少ない会社は除く", FILTERS, filter, v => { filter = v; remember.set("filter", v); render(); }, 4));
+    frag.append(...chipRow("何社まで見るか", COUNTS.map(c => ({ v: c, label: `${c}社` })), count,
+      v => { count = v; remember.set("count", v); render(); }, 3));
 
-    frag.append(h("div", { class: "field", style: "margin-bottom:6px" }, "何社まで見るか"));
-    frag.append(h("div", { class: "chips", style: "grid-template-columns:repeat(3,1fr)", role: "group", "aria-label": "何社まで見るか" },
-      COUNTS.map(c => h("button", { type: "button", "aria-pressed": c === count,
-        onclick: () => { count = c; remember.set("count", c); render(); } }, `${c}社`))));
-
-    const rows = snap.rows.filter(r => (r.trading_value ?? 0) >= filter).slice(0, count);
+    const capRange = CAPS.find(c => c.v === cap);
+    const hasCap = snap.rows.some(r => r.market_cap != null);
+    const rows = snap.rows
+      .filter(r => (r.trading_value ?? 0) >= filter)
+      .filter(r => !market || r.market === market)
+      // 時価総額で絞るときは、時価総額が分からない会社は外す
+      .filter(r => !cap || (r.market_cap != null && r.market_cap >= capRange.lo && r.market_cap < capRange.hi))
+      .slice(0, count);
+    if (cap && !hasCap) { frag.append(h("p", { class: "empty" }, "この回の記録には、時価総額が入っていません。時価総額で絞れるのは、この機能を入れたあとの記録からです。")); return frag; }
     if (!rows.length) { frag.append(h("p", { class: "empty" }, "この条件に当てはまる会社がありません。")); return frag; }
 
     const title = `${TIMING[snap.timing] || snap.timing}　上位${rows.length}社　${when(snap.taken_at)}`;
@@ -305,7 +342,8 @@
         h("span", { class: "name" }, r.name),
         h("span", { class: "meta" },
           h("span", { class: "tag" }, shortSector(r.sector)),
-          `${num(r.price)}円（${signed(r.change)}円）`)))));
+          `${r.market}・${num(r.price)}円（${signed(r.change)}円）`,
+          r.market_cap != null ? `・時価 ${yen(r.market_cap)}` : null)))));
     return frag;
   }
 
@@ -330,7 +368,9 @@
         cell("ネットキャッシュ比率", ratio(m.net_cash_ratio))));
       parts.push(h("p", { class: "sub" }, "ネットキャッシュ比率＝（流動資産＋投資有価証券×0.7−負債合計）÷時価総額。1を超えると、時価総額より実質的なお金が多い。銀行などでは出ません。"));
     } else {
-      parts.push(h("p", { class: "sub" }, "この回は、詳しい情報が記録されていません。株探で見てください。"));
+      if (r.market_cap != null) parts.push(h("div", { class: "metrics" },
+        h("div", { class: "m" }, h("div", { class: "k" }, "時価総額"), h("div", { class: "val" }, yen(r.market_cap)))));
+      parts.push(h("p", { class: "sub" }, "この会社は、ほかの指標とニュースが記録されていません。株探で見てください。"));
     }
     parts.push(h("div", { class: "group-title", style: "margin-top:14px" }, "ニュース"));
     const news = (d && d.news) || [];
@@ -404,6 +444,7 @@
   (async () => {
     try {
       manifest = await getJSON("manifest.json");
+      try { companies = await getJSON("companies.json"); } catch (e) { companies = {}; }
       document.getElementById("updated").textContent = "このページを作った時刻：" + when(manifest.generated_at);
     } catch (e) {
       view.replaceChildren(h("p", { class: "empty" }, "読み込めませんでした。少し待ってから、ページを開き直してください。"));
